@@ -48,33 +48,32 @@ model-index:
 ---
 
 <p align="center">
-  <img src="../assets/ergotamine-hf-hero.png" alt="ERGOTAMINE v5.7b (C33H35N5O5) — 1.1T coding intelligence. 146 tok/s on your Mac." width="100%" />
+  <img src="../assets/ergotamine-hf-hero.png" alt="ERGOTAMINE v5.7b — +73% coding uplift over stock Inkling-2-Mini." width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://huggingface.co/RemergentSky"><img src="https://img.shields.io/badge/Remergent_Sky-Craft_Model_Distillery-7C3AED?style=flat-square&labelColor=090B10" alt="Remergent Sky — Craft Model Distillery" /></a>
-  <img src="https://img.shields.io/badge/Formula-C%E2%82%83%E2%82%83H%E2%82%83%E2%82%85N%E2%82%85O%E2%82%85-1E293B?style=flat-square&labelColor=090B10" alt="Formula C33H35N5O5" />
-  <img src="https://img.shields.io/badge/MoE-26.4B_%2F_3.4B_Active-1E293B?style=flat-square&labelColor=090B10" alt="26.4B / 3.4B Active MoE" />
-  <img src="https://img.shields.io/badge/Splash_Q8__0-146_tok%2Fs-7C3AED?style=flat-square&labelColor=090B10" alt="146 tok/s on Apple Silicon" />
-  <img src="https://img.shields.io/badge/Safety-0%2F72_Violations-D97706?style=flat-square&labelColor=090B10" alt="0/72 Safety Violations" />
-  <a href="https://huggingface.co/RemergentSky/ergotamine-v5.7b/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-1E293B?style=flat-square&labelColor=090B10" alt="Apache 2.0 License" /></a>
+  <a href="https://www.remergentsky.com"><img src="https://img.shields.io/badge/Remergent_Sky-Craft_Model_Distillery%E2%84%A2-E05A3A?style=flat-square&labelColor=15100B" alt="Remergent Sky — Craft Model Distillery™" /></a>
+  <img src="https://img.shields.io/badge/Single--Pass_SWE-+73.3%25_vs_Inkling-D97706?style=flat-square&labelColor=15100B" alt="+73.3% Single-Pass SWE vs Inkling-2-Mini" />
+  <img src="https://img.shields.io/badge/Agentic_SWE-62.7%25_(4x_Hard)-7C3AED?style=flat-square&labelColor=15100B" alt="62.7% Agentic SWE (4x Hard)" />
+  <img src="https://img.shields.io/badge/Suite_C_Safety-75.0%25_%C2%B7_0%2F72_Viol-D97706?style=flat-square&labelColor=15100B" alt="75.0% Suite C, 0/72 Safety Violations" />
+  <a href="https://huggingface.co/RemergentSky/ergotamine-v5.7b/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-3B2416?style=flat-square&labelColor=15100B" alt="Apache 2.0 License" /></a>
 </p>
 
 <p align="center">
+  <a href="https://www.remergentsky.com"><strong>remergentsky.com</strong></a> &middot;
   <a href="#quickstart-apple-silicon--splash"><strong>Quickstart</strong></a> &middot;
   <a href="#model-variants--checksums"><strong>Weights &amp; Quants</strong></a> &middot;
   <a href="#evaluation-results-frozen-held-out-suites-m5-pro-64-gb-q8_0"><strong>Benchmarks</strong></a> &middot;
   <a href="#distillation--training-summary"><strong>Distillation Recipe</strong></a> &middot;
   <a href="https://github.com/RemergentSky/ergotamine"><strong>GitHub Pipeline</strong></a> &middot;
-  <a href="https://github.com/RemergentSky/ergotamine/blob/master/docs/RESEARCH_LAB_NOTEBOOK.md"><strong>Lab Notebook</strong></a> &middot;
-  <a href="https://github.com/RemergentSky/ergotamine/blob/master/docs/MACBOOK_SPLASH_SETUP.md"><strong>MacBook Setup</strong></a>
+  <a href="https://github.com/RemergentSky/ergotamine/blob/master/docs/RESEARCH_LAB_NOTEBOOK.md"><strong>Lab Notebook</strong></a>
 </p>
 
 ---
 
-# ERGOTAMINE v5.7b (`C₃₃H₃₅N₅O₅`)
+# ERGOTAMINE v5.7b
 
-> **1.1T coding intelligence. 146 tok/s on your Mac.**
+> **+73% coding uplift over stock `Inkling-2-Mini`** — same 26.4B / 3.4B footprint, same `146 tok/s` Apple Silicon speed.
 > Crafted by **Remergent Sky — Craft Model Distillery™**.
 
 **`ergotamine v5.7b`** (`phase5_7b_dpo_ep0_5`) is a **Mac-local agentic coding engine** distilled from **`Amazon-FMR/Ergo`** (1.1T total / 55B active MoE) + local Apple Silicon execution-verified ReST^EM and surgical on-policy DPO onto **`thinkingmachines/Inkling-2-Mini`** (26.4B total / 3.4B active looped MoE).
@@ -205,5 +204,5 @@ All runs were evaluated locally on an **M5 Pro MacBook Pro (64 GB)** serving ide
 ```
 
 <p align="center">
-  <sub><strong>Remergent Sky — Craft Model Distillery™</strong> &middot; <code>ergotamine v5.7b</code> (<code>C₃₃H₃₅N₅O₅</code>)</sub>
+  <sub><strong>Remergent Sky — Craft Model Distillery™</strong> &middot; <code>ergotamine v5.7b</code></sub>
 </p>

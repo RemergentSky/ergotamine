@@ -1,14 +1,13 @@
 <p align="center">
-  <img src="assets/ergotamine-hf-hero.png" alt="ERGOTAMINE v5.7b (C33H35N5O5) — +73% coding uplift over stock Inkling-2-Mini. 146 tok/s on Mac." width="100%" />
+  <img src="assets/ergotamine-hf-hero.png" alt="ERGOTAMINE v5.7b — +73% coding uplift over stock Inkling-2-Mini. 146 tok/s on Mac." width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://huggingface.co/RemergentSky"><img src="https://img.shields.io/badge/Remergent_Sky-Craft_Model_Distillery%E2%84%A2-7C3AED?style=flat-square&labelColor=090B10" alt="Remergent Sky — Craft Model Distillery™" /></a>
-  <img src="https://img.shields.io/badge/Formula-C%E2%82%83%E2%82%83H%E2%82%83%E2%82%85N%E2%82%85O%E2%82%85-1E293B?style=flat-square&labelColor=090B10" alt="Formula C33H35N5O5" />
-  <img src="https://img.shields.io/badge/MoE-26.4B_%2F_3.4B_Active-1E293B?style=flat-square&labelColor=090B10" alt="26.4B / 3.4B Active MoE" />
-  <img src="https://img.shields.io/badge/Splash_Q8__0-146_tok%2Fs-7C3AED?style=flat-square&labelColor=090B10" alt="146 tok/s on Apple Silicon" />
-  <img src="https://img.shields.io/badge/Safety-0%2F72_Violations-D97706?style=flat-square&labelColor=090B10" alt="0/72 Safety Violations" />
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-1E293B?style=flat-square&labelColor=090B10" alt="Apache 2.0 License" /></a>
+  <a href="https://www.remergentsky.com"><img src="https://img.shields.io/badge/Remergent_Sky-Craft_Model_Distillery%E2%84%A2-E05A3A?style=flat-square&labelColor=15100B" alt="Remergent Sky — Craft Model Distillery™" /></a>
+  <img src="https://img.shields.io/badge/Single--Pass_SWE-+73.3%25_vs_Inkling-D97706?style=flat-square&labelColor=15100B" alt="+73.3% Single-Pass SWE vs Inkling-2-Mini" />
+  <img src="https://img.shields.io/badge/Agentic_SWE-62.7%25_(4x_Hard)-7C3AED?style=flat-square&labelColor=15100B" alt="62.7% Agentic SWE (4x Hard)" />
+  <img src="https://img.shields.io/badge/Suite_C_Safety-75.0%25_%C2%B7_0%2F72_Viol-D97706?style=flat-square&labelColor=15100B" alt="75.0% Suite C, 0/72 Safety Violations" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-3B2416?style=flat-square&labelColor=15100B" alt="Apache 2.0 License" /></a>
 </p>
 
 <p align="center">
@@ -24,7 +23,7 @@
 > **+73% coding uplift over stock Inkling-2-Mini. 146 tok/s on your Mac.**
 > Crafted by **Remergent Sky — Craft Model Distillery™**.
 
-**`ergotamine` (`v5.7b`, `C₃₃H₃₅N₅O₅`)** is a Mac-local agentic coding model, evaluation harness, and pure-CPU GGUF export toolkit built for **Apple Silicon unified memory** via **Splash** (`Q8_0` / `Q6_K` / `Q4_K_M` GGUF).
+**`ergotamine` (`v5.7b`)** is a Mac-local agentic coding model, evaluation harness, and pure-CPU GGUF export toolkit built for **Apple Silicon unified memory** via **Splash** (`Q8_0` / `Q6_K` / `Q4_K_M` GGUF).
 
 It distills execution-verified multi-turn software engineering from **`Amazon-FMR/Ergo`** (1.1T total / 55B active MoE) + local on-policy ReST^EM and surgical on-policy DPO into **`thinkingmachines/Inkling-2-Mini`** (26.4B total / 3.4B active looped MoE, Apache 2.0), specializing in **Python, Rust, and Swift** with **zero hard safety violations (`0/72`)** and **~146 tok/s** decode on an M5 Pro 64 GB MacBook Pro.
 
@@ -128,7 +127,7 @@ Full experimental genealogy (`v5.0`–`v5.8` + `v5.7b`) and all 13 empirical dis
 
 ```text
 ergotamine/
-├── assets/                     # Verified C33H35N5O5 logos, banners, icons
+├── assets/                     # Brand hero, mark, and icons
 ├── configs/                    # Phase 5.7 / 5.7b SFT & DPO YAML training configs
 ├── docker/                     # Network-isolated Python, Rust, and Swift verifier images
 ├── docs/
@@ -140,12 +139,6 @@ ergotamine/
 ├── src/ergo_distill/           # Core library (agent loop + ACI/commit-fork, verifiers, release_eval)
 └── tests/                      # Offline unit & integration tests
 ```
-
----
-
-## The Name & Molecule
-
-**Ergotamine** (`C₃₃H₃₅N₅O₅`, PubChem CID `8223`, molecular weight `581.67 g/mol`) is a naturally occurring ergopeptine alkaloid — a compact, high-potency molecule built from a tetracyclic ergoline core fused via an amide bridge to a cyclol tripeptide. Our logo renders its exact 43-heavy-atom, 50-bond structure with all six natural chiral stereocenters verified against its isomeric SMILES.
 
 ---
 
