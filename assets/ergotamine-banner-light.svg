@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" fill="none">
+  <title>ergotamine — Mac-Local Coding Engine</title>
+  <defs>
+    <linearGradient id="b_bg_light" x1="0" y1="0" x2="1280" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8F7F4"/>
+    </linearGradient>
+    <radialGradient id="b_glow_light" cx="73%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid_light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E2E8F0" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+    <linearGradient id="wm_fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="60%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="wm_grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" seed="7" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono" result="soft">
+        <feFuncA type="linear" slope="0.26"/>
+      </feComponentTransfer>
+      <feComposite in="soft" in2="SourceAlpha" operator="in" result="clipped"/>
+      <feBlend mode="overlay" in="clipped" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="400" rx="20" fill="url(#b_bg_light)"/>
+  <rect width="1280" height="400" rx="20" fill="url(#grid_light)"/>
+  <rect width="1280" height="400" rx="20" fill="url(#b_glow_light)"/>
+  <rect x="1" y="1" width="1278" height="398" rx="19" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Left typography block -->
+  <g transform="translate(64, 96)">
+    <g transform="translate(-5.28, 64) scale(0.8002)" aria-label="ERGOTAMINE">
+      <path d="M52.2 0L6.6 0L6.6-70L51.6-70L51.6-58L19.8-58L19.8-41.3L48.8-41.3L48.8-29.3L19.8-29.3L19.8-12L52.2-12L52.2 0ZM76.7 0L63.5 0L63.5-70L93.9-70Q100.5-70 105.4-67.7Q110.3-65.4 113-61.2Q115.7-57 115.7-51.3L115.7-51.3L115.7-50.1Q115.7-43.8 112.7-39.9Q109.7-36 105.3-34.2L105.3-34.2L105.3-32.4Q109.3-32.2 111.5-29.7Q113.7-27.1 113.7-22.9L113.7-22.9L113.7 0L100.5 0L100.5-21Q100.5-23.4 99.3-24.9Q98-26.4 95.1-26.4L95.1-26.4L76.7-26.4L76.7 0ZM76.7-58L76.7-38.4L92.5-38.4Q97.2-38.4 99.9-41.0Q102.5-43.5 102.5-47.7L102.5-47.7L102.5-48.7Q102.5-52.9 99.9-55.5Q97.3-58 92.5-58L92.5-58L76.7-58ZM152.4 1.4L152.4 1.4Q145.2 1.4 139.4-1.9Q133.5-5.1 130.1-11.4Q126.6-17.6 126.6-26.6L126.6-26.6L126.6-43.4Q126.6-56.9 134.2-64.2Q141.8-71.4 154.8-71.4L154.8-71.4Q167.7-71.4 174.8-64.5Q181.8-57.7 181.8-46L181.8-46L181.8-45.6L168.8-45.6L168.8-46.4Q168.8-50.1 167.3-53.1Q165.7-56.1 162.6-57.9Q159.5-59.6 154.8-59.6L154.8-59.6Q147.8-59.6 143.8-55.3Q139.8-51 139.8-43.6L139.8-43.6L139.8-26.4Q139.8-19.1 143.8-14.7Q147.8-10.2 155-10.2L155-10.2Q162.2-10.2 165.5-14Q168.8-17.8 168.8-23.6L168.8-23.6L168.8-24.6L152.2-24.6L152.2-35.8L181.8-35.8L181.8 0L169.6 0L169.6-6.7L167.8-6.7Q167.1-5 165.6-3.1Q164-1.2 160.9 0.1Q157.8 1.4 152.4 1.4ZM223.1 1.4L223.1 1.4Q209.9 1.4 202.1-5.9Q194.3-13.1 194.3-26.6L194.3-26.6L194.3-43.4Q194.3-56.9 202.1-64.2Q209.9-71.4 223.1-71.4L223.1-71.4Q236.3-71.4 244.1-64.2Q251.9-56.9 251.9-43.4L251.9-43.4L251.9-26.6Q251.9-13.1 244.1-5.9Q236.3 1.4 223.1 1.4ZM223.1-10.4L223.1-10.4Q230.5-10.4 234.6-14.7Q238.7-19 238.7-26.2L238.7-26.2L238.7-43.8Q238.7-51 234.6-55.3Q230.5-59.6 223.1-59.6L223.1-59.6Q215.8-59.6 211.7-55.3Q207.5-51 207.5-43.8L207.5-43.8L207.5-26.2Q207.5-19 211.7-14.7Q215.8-10.4 223.1-10.4ZM291.6 0L278.4 0L278.4-58L258-58L258-70L312-70L312-58L291.6-58L291.6 0ZM324.9 0L311.3 0L329.7-70L352.7-70L371.1 0L357.5 0L353.7-15.4L328.7-15.4L324.9 0ZM340.3-61.7L331.8-27.6L350.6-27.6L342.1-61.7L340.3-61.7ZM393.8 0L381 0L381-70L405.5-70L417.6-9L419.4-9L431.5-70L456-70L456 0L443.2 0L443.2-60.3L441.4-60.3L429.4 0L407.6 0L395.6-60.3L393.8-60.3L393.8 0ZM483.9 0L470.7 0L470.7-70L483.9-70L483.9 0ZM511.6 0L498.6 0L498.6-70L523.7-70L537.6-9L539.4-9L539.4-70L552.4-70L552.4 0L527.3 0L513.4-61L511.6-61L511.6 0ZM612.7 0L567.1 0L567.1-70L612.1-70L612.1-58L580.3-58L580.3-41.3L609.3-41.3L609.3-29.3L580.3-29.3L580.3-12L612.7-12L612.7 0Z" fill="url(#wm_fill)" filter="url(#wm_grain)"/>
+    </g>
+
+    <text x="2" y="108" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="21" font-weight="450" fill="#334155">Mac-local coding engine distilled from 1.1T Ergo</text>
+    <text x="2" y="136" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="18" font-weight="400" fill="#64748B">Python · Rust · Swift  —  MLX native on Apple Silicon</text>
+
+    <!-- Spec pills -->
+    <g transform="translate(0, 174)">
+      <rect x="0" y="0" width="178" height="34" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+      <text x="89" y="21.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#1E293B">26.4B / 3.4B active</text>
+
+      <rect x="190" y="0" width="162" height="34" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+      <text x="271" y="21.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#1E293B">MLX 6-bit · 26 GB</text>
+
+      <rect x="364" y="0" width="164" height="34" rx="8" fill="#F1F5F9" stroke="#D97706" stroke-opacity="0.5"/>
+      <text x="446" y="21.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#D97706">Sandbox Verified</text>
+    </g>
+  </g>
+
+  <!-- Right chemical structure -->
+  <g transform="translate(736.32, 247.72) scale(0.9962)">
+    <polygon points="257.51,-102.67 233.86,-142.27 228.40,-138.44" fill="#18181B" stroke="#18181B" stroke-width="0.6" stroke-linejoin="round"/>
+  <line x1="257.51" y1="-102.67" x2="284.55" y2="-65.46" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="288.04" y1="-64.33" x2="277.66" y2="-32.39" stroke="#18181B" stroke-width="2.02" stroke-linecap="round"/>
+  <line x1="281.06" y1="-66.59" x2="270.68" y2="-34.66" stroke="#18181B" stroke-width="2.02" stroke-linecap="round"/>
+  <line x1="284.55" y1="-65.46" x2="316.49" y2="-75.84" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="339.05" y1="-73.46" x2="368.14" y2="-56.67" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="368.14" y1="-56.67" x2="407.97" y2="-79.67" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="409.81" y1="-82.85" x2="438.89" y2="-66.06" stroke="#18181B" stroke-width="2.02" stroke-linecap="round"/>
+  <line x1="406.14" y1="-76.50" x2="435.22" y2="-59.71" stroke="#18181B" stroke-width="2.02" stroke-linecap="round"/>
+  <line x1="407.97" y1="-79.67" x2="407.97" y2="-113.25" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="417.20" y1="-133.98" x2="442.16" y2="-156.45" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="442.16" y1="-156.45" x2="423.45" y2="-198.48" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="423.45" y1="-198.48" x2="377.70" y2="-193.67" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="377.70" y1="-193.67" x2="368.14" y2="-148.67" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="397.22" y1="-131.88" x2="368.14" y2="-148.67" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="368.14" y1="-148.67" x2="328.30" y2="-125.67" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="328.30" y1="-92.09" x2="328.30" y2="-125.67" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="328.30" y1="-125.67" x2="296.36" y2="-136.05" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="257.51" y1="-102.67" x2="277.25" y2="-129.84" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="326.35" y1="-131.50" x2="328.99" y2="-131.78" stroke="#18181B" stroke-width="1.79" stroke-linecap="round"/>
+<line x1="325.27" y1="-137.41" x2="328.82" y2="-137.79" stroke="#18181B" stroke-width="1.79" stroke-linecap="round"/>
+<line x1="324.18" y1="-143.33" x2="328.65" y2="-143.80" stroke="#18181B" stroke-width="1.79" stroke-linecap="round"/>
+<line x1="323.10" y1="-149.25" x2="328.49" y2="-149.81" stroke="#18181B" stroke-width="1.79" stroke-linecap="round"/>
+<line x1="322.01" y1="-155.16" x2="328.32" y2="-155.82" stroke="#18181B" stroke-width="1.79" stroke-linecap="round"/>
+  <line x1="373.39" y1="-50.22" x2="371.10" y2="-48.90" stroke="#18181B" stroke-width="1.79" stroke-linecap="round"/>
+<line x1="377.90" y1="-43.34" x2="374.80" y2="-41.55" stroke="#18181B" stroke-width="1.79" stroke-linecap="round"/>
+<line x1="382.40" y1="-36.46" x2="378.51" y2="-34.21" stroke="#18181B" stroke-width="1.79" stroke-linecap="round"/>
+<line x1="386.91" y1="-29.57" x2="382.22" y2="-26.86" stroke="#18181B" stroke-width="1.79" stroke-linecap="round"/>
+<line x1="391.42" y1="-22.69" x2="385.92" y2="-19.52" stroke="#18181B" stroke-width="1.79" stroke-linecap="round"/>
+  <line x1="391.14" y1="-16.84" x2="368.14" y2="23.00" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="368.14" y1="23.00" x2="391.14" y2="62.84" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="366.04" y1="32.71" x2="381.68" y2="59.80" stroke="#18181B" stroke-width="1.98" stroke-linecap="round"/>
+  <line x1="391.14" y1="62.84" x2="368.14" y2="102.67" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="368.14" y1="102.67" x2="322.14" y2="102.67" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="360.78" y1="96.00" x2="329.50" y2="96.00" stroke="#18181B" stroke-width="1.98" stroke-linecap="round"/>
+  <line x1="322.14" y1="102.67" x2="299.14" y2="62.84" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="299.14" y1="62.84" x2="322.14" y2="23.00" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="308.59" y1="59.80" x2="324.23" y2="32.71" stroke="#18181B" stroke-width="1.98" stroke-linecap="round"/>
+  <line x1="368.14" y1="23.00" x2="322.14" y2="23.00" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="257.51" y1="-102.67" x2="228.43" y2="-85.88" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="206.92" y1="-85.88" x2="177.84" y2="-102.67" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="174.17" y1="-102.67" x2="174.17" y2="-136.25" stroke="#18181B" stroke-width="2.02" stroke-linecap="round"/>
+  <line x1="181.51" y1="-102.67" x2="181.51" y2="-136.25" stroke="#18181B" stroke-width="2.02" stroke-linecap="round"/>
+  <polygon points="138.00,-79.67 179.50,-99.79 176.17,-105.56" fill="#18181B" stroke="#18181B" stroke-width="0.6" stroke-linejoin="round"/>
+  <line x1="138.00" y1="-79.67" x2="161.00" y2="-39.84" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="161.00" y1="-39.84" x2="144.21" y2="-10.76" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="125.58" y1="0.00" x2="92.00" y2="0.00" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="92.00" y1="0.00" x2="69.00" y2="39.84" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="69.00" y1="39.84" x2="23.00" y2="39.84" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="23.00" y1="39.84" x2="-12.99" y2="68.49" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="13.09" y1="39.20" x2="-11.38" y2="58.69" stroke="#18181B" stroke-width="1.98" stroke-linecap="round"/>
+  <line x1="-12.99" y1="68.49" x2="-42.07" y2="51.70" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="-50.98" y1="33.21" x2="-46.00" y2="0.00" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="-46.00" y1="0.00" x2="-69.00" y2="-39.84" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="-43.90" y1="-9.71" x2="-59.54" y2="-36.80" stroke="#18181B" stroke-width="1.98" stroke-linecap="round"/>
+  <line x1="-69.00" y1="-39.84" x2="-46.00" y2="-79.67" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="-46.00" y1="-79.67" x2="0.00" y2="-79.67" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="-38.64" y1="-73.00" x2="-7.36" y2="-73.00" stroke="#18181B" stroke-width="1.98" stroke-linecap="round"/>
+  <line x1="0.00" y1="-79.67" x2="23.00" y2="-39.84" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="23.00" y1="-39.84" x2="0.00" y2="0.00" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="13.54" y1="-36.80" x2="-2.10" y2="-9.71" stroke="#18181B" stroke-width="1.98" stroke-linecap="round"/>
+  <line x1="23.00" y1="39.84" x2="0.00" y2="0.00" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="-46.00" y1="0.00" x2="0.00" y2="0.00" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="23.00" y1="-39.84" x2="69.00" y2="-39.84" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="92.00" y1="0.00" x2="69.00" y2="-39.84" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="69.00" y1="-39.84" x2="92.00" y2="-79.67" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="78.46" y1="-42.88" x2="94.10" y2="-69.97" stroke="#18181B" stroke-width="1.98" stroke-linecap="round"/>
+  <line x1="138.00" y1="-79.67" x2="92.00" y2="-79.67" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <line x1="144.21" y1="10.76" x2="161.00" y2="39.84" stroke="#18181B" stroke-width="2.30" stroke-linecap="round"/>
+  <polygon points="92.00,0.00 100.38,20.50 105.56,17.51" fill="#18181B" stroke="#18181B" stroke-width="0.6" stroke-linejoin="round"/>
+  <polygon points="368.14,-148.67 362.69,-170.14 357.14,-167.90" fill="#18181B" stroke="#18181B" stroke-width="0.6" stroke-linejoin="round"/>
+  <text x="270.33" y="-16.24" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="15.64" font-weight="650" fill="#D97706">O</text>
+  <text x="328.30" y="-74.20" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="15.64" font-weight="650" fill="#7C3AED">N</text>
+  <text x="447.81" y="-51.20" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="15.64" font-weight="650" fill="#D97706">O</text>
+  <text x="407.97" y="-120.20" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="15.64" font-weight="650" fill="#7C3AED">N</text>
+  <text x="284.55" y="-134.42" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="15.64" font-weight="650" fill="#D97706">O</text>
+  <text x="323.49" y="-165.95" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="15.64" font-weight="650" fill="#D97706">OH</text>
+  <text x="217.67" y="-74.20" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="15.64" font-weight="650" fill="#7C3AED">NH</text>
+  <text x="177.84" y="-143.20" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="15.64" font-weight="650" fill="#D97706">O</text>
+  <text x="138.00" y="5.47" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="15.64" font-weight="650" fill="#7C3AED">N</text>
+  <text x="-52.82" y="50.97" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="15.64" font-weight="650" fill="#7C3AED">NH</text>
+  <text x="108.56" y="34.16" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="15.64" font-weight="650" fill="#18181B">H</text>
+  <text x="355.73" y="-173.91" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="15.64" font-weight="650" fill="#18181B">H</text>
+  </g>
+</svg>

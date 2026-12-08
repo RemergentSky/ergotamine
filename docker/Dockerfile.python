@@ -1,0 +1,9 @@
+FROM docker.io/library/python:3.12-slim
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends git \
+    && rm -rf /var/lib/apt/lists/* \
+    && python -m pip install --no-cache-dir pytest==8.3.5 hypothesis==6.131.9 freezegun==1.5.1
+
+ENV HOME=/tmp \
+    PYTHONPATH=/workspace/src:/workspace

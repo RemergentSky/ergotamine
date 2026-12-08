@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <title>ergotamine</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111526"/>
+      <stop offset="55%" stop-color="#0B0E17"/>
+      <stop offset="100%" stop-color="#07090F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="44%" r="54%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#6366F1" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#07090F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="wm_fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="60%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+    <filter id="wm_grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" seed="7" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono" result="soft">
+        <feFuncA type="linear" slope="0.28"/>
+      </feComponentTransfer>
+      <feComposite in="soft" in2="SourceAlpha" operator="in" result="clipped"/>
+      <feBlend mode="overlay" in="clipped" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#glow)"/>
+  <rect x="4" y="4" width="504" height="504" rx="108" stroke="url(#rim)" stroke-width="2"/>
+  <g transform="translate(103.54, 256.56) scale(1.0285)">
+    <polygon points="201.53,-80.35 183.02,-111.34 178.74,-108.35" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0.6" stroke-linejoin="round"/>
+  <line x1="201.53" y1="-80.35" x2="222.69" y2="-51.23" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="225.42" y1="-50.34" x2="214.30" y2="-16.10" stroke="#F8FAFC" stroke-width="3.87" stroke-linecap="round"/>
+  <line x1="219.96" y1="-52.12" x2="208.84" y2="-17.88" stroke="#F8FAFC" stroke-width="3.87" stroke-linecap="round"/>
+  <line x1="222.69" y1="-51.23" x2="256.93" y2="-62.35" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="256.93" y1="-62.35" x2="288.11" y2="-44.35" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="288.11" y1="-44.35" x2="319.28" y2="-62.35" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="320.72" y1="-64.84" x2="351.90" y2="-46.84" stroke="#F8FAFC" stroke-width="3.87" stroke-linecap="round"/>
+  <line x1="317.85" y1="-59.87" x2="349.02" y2="-41.87" stroke="#F8FAFC" stroke-width="3.87" stroke-linecap="round"/>
+  <line x1="319.28" y1="-62.35" x2="319.28" y2="-98.35" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="319.28" y1="-98.35" x2="346.04" y2="-122.44" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="346.04" y1="-122.44" x2="331.39" y2="-155.33" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="331.39" y1="-155.33" x2="295.59" y2="-151.57" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="295.59" y1="-151.57" x2="288.11" y2="-116.35" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="319.28" y1="-98.35" x2="288.11" y2="-116.35" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="288.11" y1="-116.35" x2="256.93" y2="-98.35" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="256.93" y1="-62.35" x2="256.93" y2="-98.35" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="256.93" y1="-98.35" x2="222.69" y2="-109.48" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="201.53" y1="-80.35" x2="222.69" y2="-109.48" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="255.23" y1="-104.64" x2="257.29" y2="-104.86" stroke="#F8FAFC" stroke-width="3.43" stroke-linecap="round"/>
+<line x1="254.19" y1="-110.99" x2="256.98" y2="-111.29" stroke="#F8FAFC" stroke-width="3.43" stroke-linecap="round"/>
+<line x1="253.16" y1="-117.35" x2="256.66" y2="-117.72" stroke="#F8FAFC" stroke-width="3.43" stroke-linecap="round"/>
+<line x1="252.13" y1="-123.71" x2="256.35" y2="-124.15" stroke="#F8FAFC" stroke-width="3.43" stroke-linecap="round"/>
+<line x1="251.10" y1="-130.06" x2="256.04" y2="-130.58" stroke="#F8FAFC" stroke-width="3.43" stroke-linecap="round"/>
+  <line x1="292.22" y1="-39.30" x2="290.42" y2="-38.27" stroke="#F8FAFC" stroke-width="3.43" stroke-linecap="round"/>
+<line x1="295.75" y1="-33.92" x2="293.32" y2="-32.52" stroke="#F8FAFC" stroke-width="3.43" stroke-linecap="round"/>
+<line x1="299.27" y1="-28.53" x2="296.22" y2="-26.77" stroke="#F8FAFC" stroke-width="3.43" stroke-linecap="round"/>
+<line x1="302.80" y1="-23.15" x2="299.13" y2="-21.02" stroke="#F8FAFC" stroke-width="3.43" stroke-linecap="round"/>
+<line x1="306.33" y1="-17.76" x2="302.03" y2="-15.28" stroke="#F8FAFC" stroke-width="3.43" stroke-linecap="round"/>
+  <line x1="306.11" y1="-13.18" x2="288.11" y2="18.00" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="288.11" y1="18.00" x2="306.11" y2="49.18" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="286.47" y1="25.60" x2="298.71" y2="46.80" stroke="#F8FAFC" stroke-width="3.78" stroke-linecap="round"/>
+  <line x1="306.11" y1="49.18" x2="288.11" y2="80.35" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="288.11" y1="80.35" x2="252.11" y2="80.35" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="282.35" y1="75.13" x2="257.87" y2="75.13" stroke="#F8FAFC" stroke-width="3.78" stroke-linecap="round"/>
+  <line x1="252.11" y1="80.35" x2="234.11" y2="49.18" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="234.11" y1="49.18" x2="252.11" y2="18.00" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="241.51" y1="46.80" x2="253.75" y2="25.60" stroke="#F8FAFC" stroke-width="3.78" stroke-linecap="round"/>
+  <line x1="288.11" y1="18.00" x2="252.11" y2="18.00" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="201.53" y1="-80.35" x2="170.35" y2="-62.35" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="170.35" y1="-62.35" x2="139.18" y2="-80.35" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="136.31" y1="-80.35" x2="136.31" y2="-116.35" stroke="#F8FAFC" stroke-width="3.87" stroke-linecap="round"/>
+  <line x1="142.05" y1="-80.35" x2="142.05" y2="-116.35" stroke="#F8FAFC" stroke-width="3.87" stroke-linecap="round"/>
+  <polygon points="108.00,-62.35 140.48,-78.09 137.87,-82.61" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="0.6" stroke-linejoin="round"/>
+  <line x1="108.00" y1="-62.35" x2="126.00" y2="-31.18" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="126.00" y1="-31.18" x2="108.00" y2="0.00" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="108.00" y1="0.00" x2="72.00" y2="0.00" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="72.00" y1="0.00" x2="54.00" y2="31.18" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="54.00" y1="31.18" x2="18.00" y2="31.18" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="18.00" y1="31.18" x2="-10.16" y2="53.60" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="10.24" y1="30.68" x2="-8.91" y2="45.93" stroke="#F8FAFC" stroke-width="3.78" stroke-linecap="round"/>
+  <line x1="-10.16" y1="53.60" x2="-41.34" y2="35.60" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="-41.34" y1="35.60" x2="-36.00" y2="0.00" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="-36.00" y1="0.00" x2="-54.00" y2="-31.18" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="-34.36" y1="-7.60" x2="-46.60" y2="-28.80" stroke="#F8FAFC" stroke-width="3.78" stroke-linecap="round"/>
+  <line x1="-54.00" y1="-31.18" x2="-36.00" y2="-62.35" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="-36.00" y1="-62.35" x2="0.00" y2="-62.35" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="-30.24" y1="-57.13" x2="-5.76" y2="-57.13" stroke="#F8FAFC" stroke-width="3.78" stroke-linecap="round"/>
+  <line x1="0.00" y1="-62.35" x2="18.00" y2="-31.18" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="18.00" y1="-31.18" x2="0.00" y2="0.00" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="10.60" y1="-28.80" x2="-1.64" y2="-7.60" stroke="#F8FAFC" stroke-width="3.78" stroke-linecap="round"/>
+  <line x1="18.00" y1="31.18" x2="0.00" y2="0.00" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="-36.00" y1="0.00" x2="0.00" y2="0.00" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="18.00" y1="-31.18" x2="54.00" y2="-31.18" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="72.00" y1="0.00" x2="54.00" y2="-31.18" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="54.00" y1="-31.18" x2="72.00" y2="-62.35" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="61.40" y1="-33.56" x2="73.64" y2="-54.76" stroke="#F8FAFC" stroke-width="3.78" stroke-linecap="round"/>
+  <line x1="108.00" y1="-62.35" x2="72.00" y2="-62.35" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <line x1="108.00" y1="0.00" x2="126.00" y2="31.18" stroke="#F8FAFC" stroke-width="4.40" stroke-linecap="round"/>
+  <circle cx="211.57" cy="-16.99" r="7.26" fill="#0D101B"/>
+  <circle cx="211.57" cy="-16.99" r="4.18" fill="#F59E0B"/>
+  <circle cx="256.93" cy="-62.35" r="7.26" fill="#0D101B"/>
+  <circle cx="256.93" cy="-62.35" r="4.18" fill="#A78BFA"/>
+  <circle cx="350.46" cy="-44.35" r="7.26" fill="#0D101B"/>
+  <circle cx="350.46" cy="-44.35" r="4.18" fill="#F59E0B"/>
+  <circle cx="319.28" cy="-98.35" r="7.26" fill="#0D101B"/>
+  <circle cx="319.28" cy="-98.35" r="4.18" fill="#A78BFA"/>
+  <circle cx="222.69" cy="-109.48" r="7.26" fill="#0D101B"/>
+  <circle cx="222.69" cy="-109.48" r="4.18" fill="#F59E0B"/>
+  <circle cx="253.17" cy="-134.16" r="7.26" fill="#0D101B"/>
+  <circle cx="253.17" cy="-134.16" r="4.18" fill="#F59E0B"/>
+  <circle cx="170.35" cy="-62.35" r="7.26" fill="#0D101B"/>
+  <circle cx="170.35" cy="-62.35" r="4.18" fill="#A78BFA"/>
+  <circle cx="139.18" cy="-116.35" r="7.26" fill="#0D101B"/>
+  <circle cx="139.18" cy="-116.35" r="4.18" fill="#F59E0B"/>
+  <circle cx="108.00" cy="0.00" r="7.26" fill="#0D101B"/>
+  <circle cx="108.00" cy="0.00" r="4.18" fill="#A78BFA"/>
+  <circle cx="-41.34" cy="35.60" r="7.26" fill="#0D101B"/>
+  <circle cx="-41.34" cy="35.60" r="4.18" fill="#A78BFA"/>
+  </g>
+  <g transform="translate(59.82, 446) scale(0.63356)" aria-label="ERGOTAMINE">
+    <path d="M52.2 0L6.6 0L6.6-70L51.6-70L51.6-58L19.8-58L19.8-41.3L48.8-41.3L48.8-29.3L19.8-29.3L19.8-12L52.2-12L52.2 0ZM76.7 0L63.5 0L63.5-70L93.9-70Q100.5-70 105.4-67.7Q110.3-65.4 113-61.2Q115.7-57 115.7-51.3L115.7-51.3L115.7-50.1Q115.7-43.8 112.7-39.9Q109.7-36 105.3-34.2L105.3-34.2L105.3-32.4Q109.3-32.2 111.5-29.7Q113.7-27.1 113.7-22.9L113.7-22.9L113.7 0L100.5 0L100.5-21Q100.5-23.4 99.3-24.9Q98-26.4 95.1-26.4L95.1-26.4L76.7-26.4L76.7 0ZM76.7-58L76.7-38.4L92.5-38.4Q97.2-38.4 99.9-41.0Q102.5-43.5 102.5-47.7L102.5-47.7L102.5-48.7Q102.5-52.9 99.9-55.5Q97.3-58 92.5-58L92.5-58L76.7-58ZM152.4 1.4L152.4 1.4Q145.2 1.4 139.4-1.9Q133.5-5.1 130.1-11.4Q126.6-17.6 126.6-26.6L126.6-26.6L126.6-43.4Q126.6-56.9 134.2-64.2Q141.8-71.4 154.8-71.4L154.8-71.4Q167.7-71.4 174.8-64.5Q181.8-57.7 181.8-46L181.8-46L181.8-45.6L168.8-45.6L168.8-46.4Q168.8-50.1 167.3-53.1Q165.7-56.1 162.6-57.9Q159.5-59.6 154.8-59.6L154.8-59.6Q147.8-59.6 143.8-55.3Q139.8-51 139.8-43.6L139.8-43.6L139.8-26.4Q139.8-19.1 143.8-14.7Q147.8-10.2 155-10.2L155-10.2Q162.2-10.2 165.5-14Q168.8-17.8 168.8-23.6L168.8-23.6L168.8-24.6L152.2-24.6L152.2-35.8L181.8-35.8L181.8 0L169.6 0L169.6-6.7L167.8-6.7Q167.1-5 165.6-3.1Q164-1.2 160.9 0.1Q157.8 1.4 152.4 1.4ZM223.1 1.4L223.1 1.4Q209.9 1.4 202.1-5.9Q194.3-13.1 194.3-26.6L194.3-26.6L194.3-43.4Q194.3-56.9 202.1-64.2Q209.9-71.4 223.1-71.4L223.1-71.4Q236.3-71.4 244.1-64.2Q251.9-56.9 251.9-43.4L251.9-43.4L251.9-26.6Q251.9-13.1 244.1-5.9Q236.3 1.4 223.1 1.4ZM223.1-10.4L223.1-10.4Q230.5-10.4 234.6-14.7Q238.7-19 238.7-26.2L238.7-26.2L238.7-43.8Q238.7-51 234.6-55.3Q230.5-59.6 223.1-59.6L223.1-59.6Q215.8-59.6 211.7-55.3Q207.5-51 207.5-43.8L207.5-43.8L207.5-26.2Q207.5-19 211.7-14.7Q215.8-10.4 223.1-10.4ZM291.6 0L278.4 0L278.4-58L258-58L258-70L312-70L312-58L291.6-58L291.6 0ZM324.9 0L311.3 0L329.7-70L352.7-70L371.1 0L357.5 0L353.7-15.4L328.7-15.4L324.9 0ZM340.3-61.7L331.8-27.6L350.6-27.6L342.1-61.7L340.3-61.7ZM393.8 0L381 0L381-70L405.5-70L417.6-9L419.4-9L431.5-70L456-70L456 0L443.2 0L443.2-60.3L441.4-60.3L429.4 0L407.6 0L395.6-60.3L393.8-60.3L393.8 0ZM483.9 0L470.7 0L470.7-70L483.9-70L483.9 0ZM511.6 0L498.6 0L498.6-70L523.7-70L537.6-9L539.4-9L539.4-70L552.4-70L552.4 0L527.3 0L513.4-61L511.6-61L511.6 0ZM612.7 0L567.1 0L567.1-70L612.1-70L612.1-58L580.3-58L580.3-41.3L609.3-41.3L609.3-29.3L580.3-29.3L580.3-12L612.7-12L612.7 0Z" fill="url(#wm_fill)" filter="url(#wm_grain)"/>
+  </g>
+</svg>

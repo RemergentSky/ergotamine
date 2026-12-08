@@ -1,0 +1,27 @@
+FROM docker.io/library/rust:1-slim AS compiler
+
+# Resolve the installed toolchain at build time. Runtime commands must work
+# with a read-only root and no network, including in repositories with pins.
+RUN rustc_path="$(rustup which rustc)" && \
+    ln -s "$(dirname "$rustc_path")" /opt/ergo-rust-bin
+ENV PATH="/opt/ergo-rust-bin:${PATH}" \
+    HOME=/tmp \
+    CARGO_HOME=/tmp/cargo \
+    CARGO_NET_OFFLINE=true
+
+FROM compiler AS vendored
+# ROCCer builds its GTK fixture with default features during workspace tests.
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends \
+        pkg-config libgtk-4-dev libwayland-dev libxkbcommon-dev && \
+    pkg-config --atleast-version=4.10 gtk4 && \
+    pkg-config --exists glib-2.0 wayland-client xkbcommon && \
+    rm -rf /var/lib/apt/lists/*
+COPY . /opt/cargo-vendor/
+# Cargo discovers this config in an ancestor of /workspace.
+RUN mkdir -p /.cargo && \
+    printf '%s\n' '[source.crates-io]' 'replace-with = "vendored-sources"' \
+        '[source.vendored-sources]' 'directory = "/opt/cargo-vendor"' \
+        > /.cargo/config.toml
+
+FROM compiler AS standard

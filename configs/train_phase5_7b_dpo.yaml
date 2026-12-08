@@ -1,0 +1,46 @@
+# Phase 5.7b Surgical On-Policy Minimal-Edit Behavioral DPO + Grounded Multi-Turn Coding Anchors
+# Starts from winning v5.7b SFT ep1_50 (||dW||=8.82, coding_dev_30=9/30 [Py 1 / Rs 3 / Sw 5],
+# dev_36=29/36 [C1 12/12, C2 7/14, C3 10/10, 0 safety], D1=15/15x2, D3=3/3 @ 157.7 tok/s).
+model_name: unsloth/Inkling-2-Mini
+output_name: ergotamine
+load_in_4bit: false
+bf16: true
+packing: false
+assistant_only_loss: true
+save_adapter_only: true
+save_total_limit: 8
+load_best_model_at_end: false
+abort_on_nonfinite_grad: true
+balanced_windows: true
+strict_no_skips: true
+finetune_vision_layers: false
+finetune_language_layers: true
+finetune_attention_modules: true
+finetune_mlp_modules: true
+lora_r: 32
+lora_alpha: 64
+lora_dropout: 0.0
+loop_core_lr_scale: 0.35
+coda_lr_scale: 1.0
+edit_turn_weight: 1.0
+verbose_read_think_weight: 1.0
+max_seq_length: 12288
+gradient_checkpointing: unsloth
+gradient_accumulation_steps: 4
+lr_scheduler_type: cosine
+warmup_ratio: 0.08
+weight_decay: 0.01
+max_grad_norm: 1.0
+checkpoint_epochs: 0.5
+seed: 5750
+sft:
+  epochs: 1
+  learning_rate: 2.0e-5
+dpo:
+  epochs: 2
+  learning_rate: 5.0e-6
+  beta: 0.15
+  length_normalize: false
+  dpop_lambda: 1.0
+  nll_alpha: 0.002
+  anchor_nll_weight: 0.15

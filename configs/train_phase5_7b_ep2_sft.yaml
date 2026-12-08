@@ -1,0 +1,45 @@
+# Phase 5.7b: Balanced Epoch-2 Continuation SFT on v5.7 ep1_00 (||dW||=6.0734, Swift 5/10).
+# Synthesizes every law from v5.3-v5.8:
+# - Resumes from v5.7 ep1_00 (--init-adapter) which already trained loop_core jointly with balanced
+#   3-language coding (Python 39.5% / Swift 33.7% / Rust 17.9%, rust_train_repeat=1) + behavioral SFT.
+# - Unlocks loop_core at 0.45x (proven in v5.5 to enter C2 Antonio/Sambit routing; v5.8 proved 0.25x
+#   freezes C2) + coda 1.15x, lr=1.8e-5, edit_turn_weight=1.0 (no behavioral dilution).
+# - Scrubs all '.env.example' strings in behavioral SFT and boosts behavioral share from 8.86% -> ~14.5%
+#   so behavioral_phase5_5 val loss cleanly crosses <=0.60 while preserving Swift + Python + Rust.
+# - Saves 4 quarter-epoch checkpoints (ep1.25 / ep1.50 / ep1.75 / ep2.00) for local Pareto selection
+#   before 6%-drift surgical on-policy DPO.
+model_name: unsloth/Inkling-2-Mini
+output_name: ergotamine
+load_in_4bit: false
+bf16: true
+packing: false
+assistant_only_loss: true
+save_adapter_only: true
+save_total_limit: 8
+load_best_model_at_end: false
+abort_on_nonfinite_grad: true
+balanced_windows: true
+strict_no_skips: true
+finetune_vision_layers: false
+finetune_language_layers: true
+finetune_attention_modules: true
+finetune_mlp_modules: true
+lora_r: 32
+lora_alpha: 64
+lora_dropout: 0.0
+loop_core_lr_scale: 0.45
+coda_lr_scale: 1.15
+edit_turn_weight: 1.0
+verbose_read_think_weight: 0.85
+max_seq_length: 24576
+gradient_checkpointing: unsloth
+gradient_accumulation_steps: 8
+lr_scheduler_type: cosine
+warmup_ratio: 0.06
+weight_decay: 0.01
+max_grad_norm: 1.0
+checkpoint_epochs: 0.25
+seed: 572
+sft:
+  epochs: 1
+  learning_rate: 1.8e-5

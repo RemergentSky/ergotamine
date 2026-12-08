@@ -1,0 +1,31 @@
+name: Eval runner smoke suite
+entries:
+  - task_id: py-sample
+    prompt: Fix is_even so it returns true for even integers and false for odd integers.
+    difficulty: easy
+    context_bucket: short
+    source: public
+    task:
+      workspace: fixtures/py_sample
+      language: python
+      test_command: [pytest, -q]
+
+  - task_id: rs-sample
+    prompt: Fix double so it multiplies the input by two.
+    difficulty: easy
+    context_bucket: short
+    source: public
+    task:
+      workspace: fixtures/rs_sample
+      language: rust
+      test_command: [cargo, test, --offline]
+
+  - task_id: swift-sample
+    prompt: Fix greeting so it returns Hello followed by a comma, a space, and the name.
+    difficulty: easy
+    context_bucket: short
+    source: public
+    task:
+      workspace: fixtures/swift_sample
+      language: swift
+      test_command: [swift, test]

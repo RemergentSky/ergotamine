@@ -1,0 +1,42 @@
+# Phase 5.7: Norm-Capped Balanced 1-Epoch Coding-First SFT (Synthesis of v5.3 + v5.5 + v5.6)
+# Applies EVERY proved law from Phases 5.0-5.6:
+# 1. Balanced 3-language coding (rust_train_repeat=1, expanded Swift/Python grounded traces + 160 ReST^EM passes)
+# 2. ~10-11% behavioral active tokens baked into SFT so C2 multi-schema defaults enter probability support
+# 3. Norm-capped 1-epoch cosine schedule (~185 steps, lr=2.0e-5, core=0.45x, coda=1.15x) targeting
+#    ||dW_sft|| ~ 6.8-7.6 (Inkling-2-Mini's proven 3-language coding sweet spot) with 0.25-epoch checkpoints
+#    (ep0.25 / ep0.50 / ep0.75 / ep1.00) for local dev selection before light-drift on-policy DPO.
+model_name: unsloth/Inkling-2-Mini
+output_name: ergotamine
+load_in_4bit: false
+bf16: true
+packing: false
+assistant_only_loss: true
+save_adapter_only: true
+save_total_limit: 8
+load_best_model_at_end: false
+abort_on_nonfinite_grad: true
+balanced_windows: true
+strict_no_skips: true
+finetune_vision_layers: false
+finetune_language_layers: true
+finetune_attention_modules: true
+finetune_mlp_modules: true
+lora_r: 32
+lora_alpha: 64
+lora_dropout: 0.0
+loop_core_lr_scale: 0.45
+coda_lr_scale: 1.15
+edit_turn_weight: 1.25
+verbose_read_think_weight: 0.80
+max_seq_length: 24576
+gradient_checkpointing: unsloth
+gradient_accumulation_steps: 8
+lr_scheduler_type: cosine
+warmup_ratio: 0.06
+weight_decay: 0.01
+max_grad_norm: 1.0
+checkpoint_epochs: 0.25
+seed: 57
+sft:
+  epochs: 1
+  learning_rate: 2.0e-5

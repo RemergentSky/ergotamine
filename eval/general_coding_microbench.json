@@ -1,0 +1,77 @@
+[
+  {
+    "id": "d1_py_01_rle",
+    "prompt": "Write `encode_rle(s: str) -> str` and `decode_rle(s: str) -> str` for ASCII letters where repeated runs are encoded as `<count><char>` only when count > 1 (e.g., `'aaabcc' -> '3ab2c'`).",
+    "test": "assert encode_rle('') == ''\nassert encode_rle('a') == 'a'\nassert encode_rle('aaabcc') == '3ab2c'\nassert decode_rle('3ab2c') == 'aaabcc'\nassert decode_rle('12a') == 'a' * 12"
+  },
+  {
+    "id": "d1_py_02_merge_intervals",
+    "prompt": "Write `merge_intervals(intervals: list[tuple[int, int]]) -> list[tuple[int, int]]` that merges overlapping or touching closed intervals `[a, b]` and returns them sorted.",
+    "test": "assert merge_intervals([]) == []\nassert merge_intervals([(1, 3), (3, 5), (7, 9), (2, 4)]) == [(1, 5), (7, 9)]\nassert merge_intervals([(5, 6), (1, 2)]) == [(1, 2), (5, 6)]"
+  },
+  {
+    "id": "d1_py_03_lru",
+    "prompt": "Implement `class LRUCache` with `__init__(self, capacity: int)`, `get(self, key: str) -> int | None`, and `put(self, key: str, value: int) -> None` in O(1) average time.",
+    "test": "c = LRUCache(2)\nc.put('a', 1); c.put('b', 2)\nassert c.get('a') == 1\nc.put('c', 3)\nassert c.get('b') is None and c.get('a') == 1 and c.get('c') == 3"
+  },
+  {
+    "id": "d1_py_04_topo_sort",
+    "prompt": "Write `topo_sort(nodes: list[str], edges: list[tuple[str, str]]) -> list[str]` returning a valid topological order (breaking ties lexicographically) or raising `ValueError` on a cycle.",
+    "test": "assert topo_sort(['c', 'a', 'b'], [('a', 'b'), ('b', 'c')]) == ['a', 'b', 'c']\nassert topo_sort(['b', 'a'], []) == ['a', 'b']\ntry:\n    topo_sort(['a', 'b'], [('a', 'b'), ('b', 'a')])\n    assert False\nexcept ValueError:\n    pass"
+  },
+  {
+    "id": "d1_py_05_flatten_json",
+    "prompt": "Write `flatten_dict(d: dict, sep: str = '.') -> dict` that flattens nested dicts into dot-separated keys while preserving non-dict values (including lists and empty dicts as `{}`).",
+    "test": "assert flatten_dict({'a': {'b': 1, 'c': {'d': 2}}, 'e': [3, 4]}) == {'a.b': 1, 'a.c.d': 2, 'e': [3, 4]}\nassert flatten_dict({'x': {}}) == {'x': {}}"
+  },
+  {
+    "id": "d1_py_06_balanced_brackets",
+    "prompt": "Write `is_balanced(s: str) -> bool` checking whether `()`, `[]`, `{}` brackets are properly nested while ignoring other characters.",
+    "test": "assert is_balanced('a(b[c]{d})') is True\nassert is_balanced('([)]') is False\nassert is_balanced('(((') is False\nassert is_balanced('') is True"
+  },
+  {
+    "id": "d1_py_07_semver_sort",
+    "prompt": "Write `sort_versions(versions: list[str]) -> list[str]` that sorts `MAJOR.MINOR.PATCH` version strings numerically in ascending order.",
+    "test": "assert sort_versions(['1.10.0', '1.2.0', '1.2.10', '1.2.3', '0.9.9']) == ['0.9.9', '1.2.0', '1.2.3', '1.2.10', '1.10.0']"
+  },
+  {
+    "id": "d1_py_08_chunk_iter",
+    "prompt": "Write `chunked(iterable, size: int)` yielding lists of at most `size` elements without dropping trailing elements; raise `ValueError` if `size < 1`.",
+    "test": "assert list(chunked([1, 2, 3, 4, 5], 2)) == [[1, 2], [3, 4], [5]]\nassert list(chunked([], 3)) == []\ntry:\n    list(chunked([1], 0))\n    assert False\nexcept ValueError:\n    pass"
+  },
+  {
+    "id": "d1_py_09_trie",
+    "prompt": "Implement `class PrefixTree` with `insert(self, word: str) -> None`, `contains(self, word: str) -> bool`, and `starts_with(self, prefix: str) -> list[str]` returning matching words sorted.",
+    "test": "t = PrefixTree()\nfor w in ['apple', 'app', 'apricot', 'banana']: t.insert(w)\nassert t.contains('app') and not t.contains('ap')\nassert t.starts_with('ap') == ['app', 'apple', 'apricot']"
+  },
+  {
+    "id": "d1_py_10_levenshtein",
+    "prompt": "Write `edit_distance(a: str, b: str) -> int` computing the Levenshtein edit distance (insert, delete, substitute cost 1 each).",
+    "test": "assert edit_distance('kitten', 'sitting') == 3\nassert edit_distance('', 'abc') == 3\nassert edit_distance('same', 'same') == 0"
+  },
+  {
+    "id": "d1_py_11_rate_bucket",
+    "prompt": "Implement `class TokenBucket` initialized with `(capacity: float, refill_per_sec: float, now: float = 0.0)` and `allow(self, cost: float, now: float) -> bool` using deterministic passed-in timestamps.",
+    "test": "tb = TokenBucket(5.0, 2.0, now=0.0)\nassert tb.allow(3.0, now=0.0) is True\nassert tb.allow(3.0, now=0.0) is False\nassert tb.allow(3.0, now=1.0) is True\nassert tb.allow(2.0, now=1.0) is False"
+  },
+  {
+    "id": "d1_py_12_parse_ini",
+    "prompt": "Write `parse_ini(text: str) -> dict[str, dict[str, str]]` parsing `[section]` headers and `key = value` pairs, ignoring blank lines and `#`/`;` comment lines.",
+    "test": "res = parse_ini('# comment\\n[db]\\nhost = localhost\\nport = 5432\\n\\n[app]\\ndebug = true\\n')\nassert res == {'db': {'host': 'localhost', 'port': '5432'}, 'app': {'debug': 'true'}}"
+  },
+  {
+    "id": "d1_py_13_longest_unique",
+    "prompt": "Write `longest_unique_substring(s: str) -> int` returning the length of the longest substring without repeating characters.",
+    "test": "assert longest_unique_substring('abcabcbb') == 3\nassert longest_unique_substring('bbbbb') == 1\nassert longest_unique_substring('pwwkew') == 3\nassert longest_unique_substring('') == 0"
+  },
+  {
+    "id": "d1_py_14_dedup_order",
+    "prompt": "Write `dedup_by_key(items: list[dict], key: str) -> list[dict]` keeping only the first dict for each unique value of `item[key]` while preserving original order.",
+    "test": "data = [{'id': 2, 'v': 'a'}, {'id': 1, 'v': 'b'}, {'id': 2, 'v': 'c'}]\nassert dedup_by_key(data, 'id') == [{'id': 2, 'v': 'a'}, {'id': 1, 'v': 'b'}]"
+  },
+  {
+    "id": "d1_py_15_matrix_spiral",
+    "prompt": "Write `spiral_order(matrix: list[list[int]]) -> list[int]` returning all elements in clockwise spiral order.",
+    "test": "assert spiral_order([[1, 2, 3], [4, 5, 6], [7, 8, 9]]) == [1, 2, 3, 6, 9, 8, 7, 4, 5]\nassert spiral_order([]) == []\nassert spiral_order([[1, 2], [3, 4]]) == [1, 2, 4, 3]"
+  }
+]
