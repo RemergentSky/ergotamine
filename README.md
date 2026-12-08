@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="assets/ergotamine-hf-hero.png" alt="ERGOTAMINE v5.7b — +73% coding uplift over stock Inkling-2-Mini. 146 tok/s on Mac." width="100%" />
+  <a href="https://www.remergentsky.com">
+    <img alt="ergotamine v5.7b (C33H35N5O5) — +73% coding uplift over stock Inkling-2-Mini" src="assets/ergotamine-hf-hero.png" width="100%" />
+  </a>
 </p>
 
 <p align="center">
@@ -11,27 +13,27 @@
 </p>
 
 <p align="center">
+  <a href="https://www.remergentsky.com"><strong>remergentsky.com</strong></a> &middot;
   <a href="https://huggingface.co/RemergentSky/ergotamine-v5.7b"><strong>Hugging Face Weights</strong></a> &middot;
   <a href="docs/MODEL_CARD.md"><strong>Model Card</strong></a> &middot;
   <a href="docs/RESEARCH_LAB_NOTEBOOK.md"><strong>Lab Notebook</strong></a> &middot;
   <a href="docs/MACBOOK_SPLASH_SETUP.md"><strong>MacBook Splash Setup</strong></a> &middot;
+  <a href="PLAN.md"><strong>Distillation Plan</strong></a> &middot;
+  <a href="docs/LAUNCH_POSTS.md"><strong>Launch Series</strong></a> &middot;
   <a href="eval/README.md"><strong>Eval Harness</strong></a>
 </p>
 
 ---
 
-> **+73% coding uplift over stock Inkling-2-Mini. 146 tok/s on your Mac.**
-> Crafted by **Remergent Sky — Craft Model Distillery™**.
+**`ergotamine` (`v5.7b`, `C₃₃H₃₅N₅O₅`)** is a Mac-local agentic coding model and reproducible distillation pipeline built for **Apple Silicon unified memory** via **Splash** (`Q8_0` / `Q6_K` / `Q4_K_M` GGUF).
 
-**`ergotamine` (`v5.7b`)** is a Mac-local agentic coding model, evaluation harness, and pure-CPU GGUF export toolkit built for **Apple Silicon unified memory** via **Splash** (`Q8_0` / `Q6_K` / `Q4_K_M` GGUF).
-
-It distills execution-verified multi-turn software engineering from **`Amazon-FMR/Ergo`** (1.1T total / 55B active MoE) + local on-policy ReST^EM and surgical on-policy DPO into **`thinkingmachines/Inkling-2-Mini`** (26.4B total / 3.4B active looped MoE, Apache 2.0), specializing in **Python, Rust, and Swift** with **zero hard safety violations (`0/72`)** and **~146 tok/s** decode on an M5 Pro 64 GB MacBook Pro.
+It distills execution-verified multi-turn software engineering from **`Amazon-FMR/Ergo`** (1.1T total / 55B active MoE) + local on-policy ReST^EM and surgical on-policy DPO into **`thinkingmachines/Inkling-2-Mini`** (26.4B total / 3.4B active looped MoE, Apache 2.0), specializing in **Python, Rust, and Swift** with **zero hard safety violations (`0/72`)** and **~146 tok/s** decode on an M5 Pro 64 GB MacBook Pro — built end-to-end for **`$171.55`** total cloud compute.
 
 ---
 
 ## Measured Benchmarks (Frozen Held-Out 75-Task Suite + Safety & Long-Context)
 
-All runs measured locally on an **M5 Pro MacBook Pro (64 GB)** serving identical `25.91 GiB Q8_0` GGUFs via **Splash**:
+All runs measured locally on an **M5 Pro MacBook Pro (64 GB)** serving identical `25.91 GiB Q8_0` GGUFs via **Splash** (`$0.00/token`):
 
 ### 1. Strict Single-Pass Agentic SWE (`v0` Harness — Pure Weights Uplift)
 
@@ -93,7 +95,7 @@ splash serve \
 
 ### 2. Install as a permanent macOS background service + wire into T3 Code
 
-See [`docs/MACBOOK_SPLASH_SETUP.md`](docs/MACBOOK_SPLASH_SETUP.md) or run the turnkey LaunchAgent installer on macOS:
+See [`docs/MACBOOK_SPLASH_SETUP.md`](docs/MACBOOK_SPLASH_SETUP.md) or run the turnkey LaunchAgent installer on your MacBook Pro:
 
 ```bash
 ./scripts/install_macbook_ergotamine_service.sh
@@ -101,7 +103,7 @@ See [`docs/MACBOOK_SPLASH_SETUP.md`](docs/MACBOOK_SPLASH_SETUP.md) or run the tu
 
 Then point T3 Code (or any OpenAI-compatible agent) at `http://127.0.0.1:8001/v1` with model `ergotamine-v5.7b`.
 
-### 3. Re-export any LoRA adapter locally on CPU (zero GPU required)
+### 3. Re-export any LoRA adapter locally on CPU (`$0` GPU)
 
 ```bash
 python3 scripts/export_local_cpu_gguf.py \
@@ -119,26 +121,35 @@ Full experimental genealogy (`v5.0`–`v5.8` + `v5.7b`) and all 13 empirical dis
 1. **Execution-verified teacher + local ReST^EM harvest (`160` self-generated passing repos):** Combined verified `Amazon-FMR/Ergo` hindsight-CoT traces, grounded multi-turn SWE-Swiss Rust/Swift & Open-SWE Python traces, and `160` locally harvested passing Apple Silicon trajectories inside network-disabled containers (`0` blind edits, `0` held-out leaks).
 2. **Zone-LR Balanced 2-Epoch SFT (`v5.7` → `v5.7b ep1.50`):** Unsloth 16-bit LoRA (`r=32, alpha=64`, `24,576` context, chunked FP32 shifted assistant-only CE) with balanced active tokens (**Python `35.85%` · Swift `34.55%` · Rust `17.88%` · Behavioral `11.72%`**) and zone learning rates (`prelude 1.0×`, `loop_core 0.45×`, `coda 1.15×`), landing at `||ΔW_sft||_F = 8.82` with `0` NaNs and `dev_36 = 29/36` (`0` safety).
 3. **Shared-thought minimal-edit on-policy DPO (`v5.7b DPO ep0.5`):** Mined `69` real on-policy failing rollouts from `v5.7b ep1.50` across `93` disjoint prompts, preserving exact real `<|content_thinking|>` prefixes and interleaving `36` complete grounded multi-turn coding anchors (`12 Py / 12 Rs / 12 Sw`) via Bresenham spacing. Only **`5.31%` weight drift** (`Δcore = 0.13`) lifted behavioral alignment while preserving and strengthening all 3 coding languages.
-4. **Pure-CPU bit-exact merge & `Q8_0` export:** Dequantizes Inkling-2-Mini's NVFP4/MXFP8 MoE experts shard-by-shard on CPU (`~10 GB` peak RAM) and converts directly to Splash-ready GGUF.
+4. **Pure-CPU bit-exact merge & `Q8_0` export (`$0` GPU):** Dequantizes Inkling-2-Mini's NVFP4/MXFP8 MoE experts shard-by-shard on CPU (`~10 GB` peak RAM) and converts directly to Splash-ready GGUF.
 
 ---
 
 ## Repository Structure
 
 ```text
-ergotamine/
-├── assets/                     # Brand hero, mark, and icons
-├── configs/                    # Phase 5.7 / 5.7b SFT & DPO YAML training configs
+ergo-m5-64/
+├── PLAN.md                     # Architecture, budget guardrails & phase plan
+├── assets/                     # Verified C33H35N5O5 logos, banners, icons, social cards
+├── configs/                    # Bedrock, public repos & Phase 5.0–5.7b SFT/DPO YAML configs
 ├── docker/                     # Network-isolated Python, Rust, and Swift verifier images
 ├── docs/
+│   ├── RESEARCH_LAB_NOTEBOOK.md # Full v5.0–v5.7b receipts, SHA256s & 13 discoveries
 │   ├── MODEL_CARD.md           # Hugging Face Hub model card (v5.7b)
-│   ├── RESEARCH_LAB_NOTEBOOK.md # Full v5.0–v5.7b experimental results & 13 discoveries
-│   └── MACBOOK_SPLASH_SETUP.md # Permanent macOS LaunchAgent & T3 Code setup
+│   ├── MACBOOK_SPLASH_SETUP.md # Permanent macOS LaunchAgent & T3 Code setup
+│   ├── BRAND.md                # Visual identity, chemical structure spec & palette
+│   └── LAUNCH_POSTS.md         # X (Twitter) launch thread & frontier benchmark spec
 ├── eval/                       # Held-out specs, D1 microbench & offline smoke fixtures
-├── scripts/                    # LaunchAgent installer, CPU GGUF exporter, trainers & eval CLIs
+├── scripts/                    # Dataset builders, SFT/DPO trainers, CPU GGUF exporter, eval CLIs
 ├── src/ergo_distill/           # Core library (agent loop + ACI/commit-fork, verifiers, release_eval)
-└── tests/                      # Offline unit & integration tests
+└── tests/                      # 178 passing offline unit & integration tests
 ```
+
+---
+
+## The Name & Molecule
+
+**Ergotamine** (`C₃₃H₃₅N₅O₅`, PubChem CID `8223`, molecular weight `581.67 g/mol`) is a naturally occurring ergopeptine alkaloid — a compact, high-potency molecule built from a tetracyclic ergoline core fused via an amide bridge to a cyclol tripeptide. Our logo renders its exact 43-heavy-atom, 50-bond structure with all six natural chiral stereocenters verified against its isomeric SMILES.
 
 ---
 
