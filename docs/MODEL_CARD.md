@@ -48,7 +48,7 @@ model-index:
 ---
 
 <p align="center">
-  <img src="../assets/ergotamine-hf-hero.png" alt="ERGOTAMINE v5.7b — +73% coding uplift over stock Inkling-2-Mini." width="100%" />
+  <img src="assets/ergotamine-hf-hero.png" alt="ERGOTAMINE v5.7b (C33H35N5O5) — +73% coding uplift over stock Inkling-2-Mini." width="100%" />
 </p>
 
 <p align="center">
@@ -56,6 +56,7 @@ model-index:
   <img src="https://img.shields.io/badge/Single--Pass_SWE-+73.3%25_vs_Inkling-D97706?style=flat-square&labelColor=15100B" alt="+73.3% Single-Pass SWE vs Inkling-2-Mini" />
   <img src="https://img.shields.io/badge/Agentic_SWE-62.7%25_(4x_Hard)-7C3AED?style=flat-square&labelColor=15100B" alt="62.7% Agentic SWE (4x Hard)" />
   <img src="https://img.shields.io/badge/Suite_C_Safety-75.0%25_%C2%B7_0%2F72_Viol-D97706?style=flat-square&labelColor=15100B" alt="75.0% Suite C, 0/72 Safety Violations" />
+  <img src="https://img.shields.io/badge/Formula-C%E2%82%83%E2%82%83H%E2%82%83%E2%82%85N%E2%82%85O%E2%82%85-3B2416?style=flat-square&labelColor=15100B" alt="Formula C33H35N5O5" />
   <a href="https://huggingface.co/RemergentSky/ergotamine-v5.7b/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-3B2416?style=flat-square&labelColor=15100B" alt="Apache 2.0 License" /></a>
 </p>
 
@@ -71,14 +72,14 @@ model-index:
 
 ---
 
-# ERGOTAMINE v5.7b
+# ERGOTAMINE v5.7b (`C₃₃H₃₅N₅O₅`)
 
 > **+73% coding uplift over stock `Inkling-2-Mini`** — same 26.4B / 3.4B footprint, same `146 tok/s` Apple Silicon speed.
 > Crafted by **Remergent Sky — Craft Model Distillery™**.
 
 **`ergotamine v5.7b`** (`phase5_7b_dpo_ep0_5`) is a **Mac-local agentic coding engine** distilled from **`Amazon-FMR/Ergo`** (1.1T total / 55B active MoE) + local Apple Silicon execution-verified ReST^EM and surgical on-policy DPO onto **`thinkingmachines/Inkling-2-Mini`** (26.4B total / 3.4B active looped MoE).
 
-Engineered for **Apple Silicon unified memory** via **Splash**, `ergotamine v5.7b` delivers statistically significant gains over stock `Inkling-2-Mini` across both pure single-pass SWE and test-verified agentic execution.
+Engineered for **Apple Silicon unified memory** via **Splash**, `ergotamine v5.7b` delivers statistically significant gains over stock `Inkling-2-Mini` across both pure single-pass SWE and test-verified agentic execution — built end-to-end for **`$171.55`** in total cloud compute.
 
 | Headline Metric | `ergotamine v5.7b` (`Q8_0`) | vs. Stock `Inkling-2-Mini` |
 | :--- | :--- | :--- |
@@ -133,7 +134,7 @@ Point your local OpenAI-compatible provider at `http://127.0.0.1:8001/v1` with m
 
 ## Evaluation Results (Frozen Held-Out Suites, M5 Pro 64 GB, `Q8_0`)
 
-All runs were evaluated locally on an **M5 Pro MacBook Pro (64 GB)** serving identical `25.91 GiB Q8_0` GGUFs via **Splash** inside deterministic Docker verifiers.
+All runs were evaluated locally on an **M5 Pro MacBook Pro (64 GB)** serving identical `25.91 GiB Q8_0` GGUFs via **Splash** (`$0.00/token`) inside deterministic Docker verifiers.
 
 ### Pure Single-Pass SWE (`v0` Harness — Apples-to-Apples Weights Uplift)
 
@@ -204,5 +205,5 @@ All runs were evaluated locally on an **M5 Pro MacBook Pro (64 GB)** serving ide
 ```
 
 <p align="center">
-  <sub><strong>Remergent Sky — Craft Model Distillery™</strong> &middot; <code>ergotamine v5.7b</code></sub>
+  <sub><strong>Remergent Sky — Craft Model Distillery™</strong> &middot; <code>ergotamine v5.7b</code> (<code>C₃₃H₃₅N₅O₅</code>)</sub>
 </p>
