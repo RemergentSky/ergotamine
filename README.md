@@ -1,9 +1,14 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ergotamine-banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/ergotamine-banner-light.svg" />
-    <img alt="ergotamine — Mac-local coding engine (C33H35N5O5)" src="assets/ergotamine-banner-dark.svg" width="100%" />
-  </picture>
+  <img src="assets/ergotamine-hf-hero.png" alt="ERGOTAMINE v5.7b (C33H35N5O5) — +73% coding uplift over stock Inkling-2-Mini. 146 tok/s on Mac." width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://huggingface.co/RemergentSky"><img src="https://img.shields.io/badge/Remergent_Sky-Craft_Model_Distillery%E2%84%A2-7C3AED?style=flat-square&labelColor=090B10" alt="Remergent Sky — Craft Model Distillery™" /></a>
+  <img src="https://img.shields.io/badge/Formula-C%E2%82%83%E2%82%83H%E2%82%83%E2%82%85N%E2%82%85O%E2%82%85-1E293B?style=flat-square&labelColor=090B10" alt="Formula C33H35N5O5" />
+  <img src="https://img.shields.io/badge/MoE-26.4B_%2F_3.4B_Active-1E293B?style=flat-square&labelColor=090B10" alt="26.4B / 3.4B Active MoE" />
+  <img src="https://img.shields.io/badge/Splash_Q8__0-146_tok%2Fs-7C3AED?style=flat-square&labelColor=090B10" alt="146 tok/s on Apple Silicon" />
+  <img src="https://img.shields.io/badge/Safety-0%2F72_Violations-D97706?style=flat-square&labelColor=090B10" alt="0/72 Safety Violations" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-1E293B?style=flat-square&labelColor=090B10" alt="Apache 2.0 License" /></a>
 </p>
 
 <p align="center">
@@ -15,6 +20,9 @@
 </p>
 
 ---
+
+> **+73% coding uplift over stock Inkling-2-Mini. 146 tok/s on your Mac.**
+> Crafted by **Remergent Sky — Craft Model Distillery™**.
 
 **`ergotamine` (`v5.7b`, `C₃₃H₃₅N₅O₅`)** is a Mac-local agentic coding model, evaluation harness, and pure-CPU GGUF export toolkit built for **Apple Silicon unified memory** via **Splash** (`Q8_0` / `Q6_K` / `Q4_K_M` GGUF).
 
