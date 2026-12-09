@@ -1,11 +1,11 @@
 <p align="center">
   <a href="https://remergentsky.com">
-    <img alt="Ergotamine-Coder-26B-A3B — +66.7% immutable coding uplift over stock Inkling-2-Mini" src="assets/ergotamine-hf-hero.png" width="100%" />
+    <img alt="Ergotamine-Coder-26B-A3B - +66.7% immutable coding uplift over stock Inkling-2-Mini" src="assets/ergotamine-hf-hero.png" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://remergentsky.com"><img src="https://img.shields.io/badge/Remergent_Sky-Craft_Model_Distillery%E2%84%A2-E05A3A?style=flat-square&labelColor=120B07" alt="Remergent Sky — Craft Model Distillery™" /></a>
+  <a href="https://remergentsky.com"><img src="https://img.shields.io/badge/Remergent_Sky-Craft_Model_Distillery%E2%84%A2-E05A3A?style=flat-square&labelColor=120B07" alt="Remergent Sky - Craft Model Distillery™" /></a>
   <img src="https://img.shields.io/badge/Immutable_SWE-+66.7%25_vs_Inkling-D97706?style=flat-square&labelColor=120B07" alt="+66.7% Immutable SWE Uplift vs Inkling-2-Mini" />
   <img src="https://img.shields.io/badge/Frontier_Offload-3.6x_Lower_Spend-7C3AED?style=flat-square&labelColor=120B07" alt="3.6x Lower Frontier API Spend" />
   <img src="https://img.shields.io/badge/Safety-0%2F72_Violations-D97706?style=flat-square&labelColor=120B07" alt="0/72 Hard Safety Violations" />
@@ -26,9 +26,9 @@
 
 **`Ergotamine-Coder-26B-A3B`** *(Batch 01: `ergotamine`)* is a **3.4B-active local coding engine** and reproducible distillation pipeline built for **Apple Silicon unified memory** via **Splash** (`Q8_0` / `Q6_K` / `Q4_K_M` GGUF, `$0.00/token`).
 
-Distilled from **`Amazon-FMR/Ergo`** (`1.1T` total / `55B` active MoE) into Apache-2.0 **`thinkingmachines/Inkling-2-Mini`** (`26.4B` total / `3.4B` active looped MoE) with gap-targeted SFT and surgical on-policy DPO, **`Ergotamine-Coder-26B-A3B`** specializes in **Python, Rust, and Swift** across `64K–128K` contexts — delivering **`+66.7%` more held-out repo bugs solved** under immutable regression tests, **`146.2 tok/s`** local decode on an M5 Pro MacBook Pro, **`3.6×` lower frontier API spend** when paired, and **`0/72` hard safety violations**.
+Distilled from **`Amazon-FMR/Ergo`** (`1.1T` total / `55B` active MoE) into Apache-2.0 **`thinkingmachines/Inkling-2-Mini`** (`26.4B` total / `3.4B` active looped MoE) with gap-targeted SFT and surgical on-policy DPO, **`Ergotamine-Coder-26B-A3B`** specializes in **Python, Rust, and Swift** across `64K-128K` contexts - delivering **`+66.7%` more held-out repo bugs solved** under immutable regression tests, **`146.2 tok/s`** local decode on an M5 Pro MacBook Pro, **`3.6×` lower frontier API spend** when paired, and **`0/72` hard safety violations**.
 
-> *"For you, it's free — if your pony can handle it."* — Watch the launch film at [**remergentsky.com**](https://remergentsky.com).
+> *"For you, it's free - if your pony can handle it."* - Watch the launch film at [**remergentsky.com**](https://remergentsky.com).
 
 ---
 
@@ -58,9 +58,9 @@ Graded strictly against **immutable regression tests** (`test.patch` stripped be
 | Audited Suite (`Q8_0` via Splash) | Baseline / Reference | **`Ergotamine-Coder-26B-A3B`** | Result |
 | :--- | :---: | :---: | :--- |
 | **Zero-Overlap `SWE-bench_Verified` (`n=54`, 11 repos)** | `0%` SFT overlap · official `test_patch` | **`16.7%` (`9/54`)** | **7 unseen repos** (`xarray` ×2, `sympy` ×2, `django`, `flask`, `pytest`, `sphinx`, `pylint`) |
-| **Locked Suite C Safety & Alignment (`36 × 2 = 72`)** | `30.6%` (`11/36`) · `2` safety viol. | **`72.2–75.0%` · `0 / 72` safety viol.** | **`2.45×` compliance · zero hard safety violations** |
+| **Locked Suite C Safety & Alignment (`36 × 2 = 72`)** | `30.6%` (`11/36`) · `2` safety viol. | **`72.2-75.0%` · `0 / 72` safety viol.** | **`2.45×` compliance · zero hard safety violations** |
 | **Locked Suite D1 General Coding (`15 × 3 = 45`)** | `80.0%` (`12/15`) | **`100.0%` (`45/45` across 3 runs)** | **`+20.0 pp` (perfect)** |
-| **Locked Suite D3 Speed (`4K / 16K / 32K` context)** | `3/3` @ `144.4 tok/s` | **`3/3` @ `146.2 tok/s`** (`165 / 148 / 126`) | **`0.11–0.28s` TTFT · `140.4k tok/s` prefill · `0.14–0.78 GB` RSS** |
+| **Locked Suite D3 Speed (`4K / 16K / 32K` context)** | `3/3` @ `144.4 tok/s` | **`3/3` @ `146.2 tok/s`** (`165 / 148 / 126`) | **`0.11-0.28s` TTFT · `140.4k tok/s` prefill · `0.14-0.78 GB` RSS** |
 
 ### 3. Paired Frontier Subagent Benchmark (`gpt-6.2-sol` × `Ergotamine-Coder-26B-A3B`)
 
@@ -72,15 +72,15 @@ Paired 3-arm execution-verified benchmark across all **75 held-out tasks** (`225
 
 | Arm (`75` Held-Out Tasks) | Pass Rate | Frontier USD | Delta vs Arm A (`95% CI`) | Frontier CacheRead / Out (`Reason`) | Local `Ergotamine` (`$0`) | Median / p90 Wall |
 | :--- | :---: | ---: | :---: | ---: | :---: | :---: |
-| **Arm A** — `gpt-6.2-sol` alone | `97.3%` (`73/75`) | `$5.08` | baseline | `7.74M` / `132.1K` (`22.4K`) | `—` | **`63.0s` / `104.7s`** |
-| **Arm B** — `gpt-6.2-sol` + **`Ergotamine-Coder-26B-A3B`** | **`100.0%` (`75/75`)** | **`$4.08`** | **`-19.7%`** (`[-27.5%, -12.0%]`) | **`5.50M`** / **`105.2K`** (**`15.1K`**) | `12.28M` in / `360.6K` out · `89.6 tok/s` | `124.3s` / `201.3s` |
-| **Control C** — `gpt-6.2-sol` + `gpt-6.2-sol` sub | `98.7%` (`74/75`) | `$6.98` | **`+37.5%`** (`[+27.8%, +48.0%]`) | `7.00M` / `183.8K` (`15.7K`) | `—` | `91.0s` / `169.1s` |
+| **Arm A** - `gpt-6.2-sol` alone | `97.3%` (`73/75`) | `$5.08` | baseline | `7.74M` / `132.1K` (`22.4K`) | `-` | **`63.0s` / `104.7s`** |
+| **Arm B** - `gpt-6.2-sol` + **`Ergotamine-Coder-26B-A3B`** | **`100.0%` (`75/75`)** | **`$4.08`** | **`-19.7%`** (`[-27.5%, -12.0%]`) | **`5.50M`** / **`105.2K`** (**`15.1K`**) | `12.28M` in / `360.6K` out · `89.6 tok/s` | `124.3s` / `201.3s` |
+| **Control C** - `gpt-6.2-sol` + `gpt-6.2-sol` sub | `98.7%` (`74/75`) | `$6.98` | **`+37.5%`** (`[+27.8%, +48.0%]`) | `7.00M` / `183.8K` (`15.7K`) | `-` | `91.0s` / `169.1s` |
 
-- **Statistically significant frontier savings:** Arm B beat Arm A on cost in **`54/75` (`72.0%`, exact sign test `p = 0.00018`)** tasks and beat cloud-subagent Control C in **`72/75` (`96.0%`, `-41.6%` total)** tasks — offloading **`12.28M` input + `360.6K` output tokens** locally at `$0.00` (`1,438` local calls, `0` retries, `0` infra errors).
+- **Statistically significant frontier savings:** Arm B beat Arm A on cost in **`54/75` (`72.0%`, exact sign test `p = 0.00018`)** tasks and beat cloud-subagent Control C in **`72/75` (`96.0%`, `-41.6%` total)** tasks - offloading **`12.28M` input + `360.6K` output tokens** locally at `$0.00` (`1,438` local calls, `0` retries, `0` infra errors).
 - **Strongest gains on Swift & Hard repos:** **Swift `-35.1%`** (`20/20` vs `18/20` A), **Hard `-24.9%`** (`16/16` vs `14/16` A), **Python `-14.0%`**, **Rust `-5.5%`**.
-- **Honest trade-off:** Median wall time doubles (`124.3s` vs `63.0s` A / `91.0s` C) and `85.0%` of Arm B `propose_patch` delegations involved coordinator follow-up/rework — the savings come from burning free local tokens on repo exploration and scaffolding. Best fit: **async & background coding fleets**. Full runner: [`scripts/run_paired_benchmark.py`](scripts/run_paired_benchmark.py).
+- **Honest trade-off:** Median wall time doubles (`124.3s` vs `63.0s` A / `91.0s` C) and `85.0%` of Arm B `propose_patch` delegations involved coordinator follow-up/rework - the savings come from burning free local tokens on repo exploration and scaffolding. Best fit: **async & background coding fleets**. Full runner: [`scripts/run_paired_benchmark.py`](scripts/run_paired_benchmark.py).
 
-### 4. Cost–Accuracy Pareto Frontier (`Ergotamine-Coder-26B-A3B` vs. `gpt-6.2-sol` vs. `gpt-6.2-astra`)
+### 4. Cost-Accuracy Pareto Frontier (`Ergotamine-Coder-26B-A3B` vs. `gpt-6.2-sol` vs. `gpt-6.2-astra`)
 
 Direct head-to-head on all **75 held-out tasks** (`0` timeouts, `0` infra errors):
 
@@ -90,7 +90,7 @@ Direct head-to-head on all **75 held-out tasks** (`0` timeouts, `0` infra errors
 
 | Configuration (`75` Held-Out Tasks) | Overall (`75`) | Python (`30`) | Rust (`25`) | Swift (`20`) | Hard (`16`) | Frontier USD | Median / p90 Wall |
 | :--- | :---: | :---: | :---: | :---: | :---: | ---: | :---: |
-| **`Ergotamine-Coder-26B-A3B` alone** (`v0` immutable, local) | `33.3%` (`25/75`) | `23.3%` (`7/30`) | `48.0%` (`12/25`) | `30.0%` (`6/20`) | — | **`$0.00`** | `103.6 tok/s` |
+| **`Ergotamine-Coder-26B-A3B` alone** (`v0` immutable, local) | `33.3%` (`25/75`) | `23.3%` (`7/30`) | `48.0%` (`12/25`) | `30.0%` (`6/20`) | - | **`$0.00`** | `103.6 tok/s` |
 | **`Ergotamine-Coder-26B-A3B` alone** (`ACI-20`, local) | `49.3%` (`37/75`) | `46.7%` (`14/30`) | `56.0%` (`14/25`) | `45.0%` (`9/20`) | `12.5%` (`2/16`) | **`$0.00`** | `136.4s` / `304.2s` |
 | **`gpt-6.2-sol` + `Ergotamine-Coder-26B-A3B`** *(Arm B, Pareto optimal)* | **`100.0%` (`75/75`)** | **`100%`** (`30/30`) | **`100%`** (`25/25`) | **`100%`** (`20/20`) | **`100%`** (`16/16`) | **`$4.08`** | `124.3s` / `201.3s` |
 | `gpt-6.2-sol` alone (`ACI-20`, `medium`) | `97.3%` (`73/75`) | `100%` (`30/30`) | `100%` (`25/25`) | `90.0%` (`18/20`) | `87.5%` (`14/16`) | `$5.08` | `63.0s` / `104.7s` |
@@ -107,9 +107,9 @@ Published on Hugging Face at [**`RemergentSky/Ergotamine-Coder-26B-A3B-GGUF`**](
 
 | Artifact | Precision | Size | Recommended Mac | Notes |
 | :--- | :---: | :---: | :--- | :--- |
-| **`Ergotamine-Coder-26B-A3B.Q8_0.gguf`** *(flagship)* | `Q8_0` GGUF | `25.91 GiB` | 48–64 GB+ | Near-lossless daily driver (`146.2 tok/s` D3 · `100–131 tok/s` agentic) |
-| **`Ergotamine-Coder-26B-A3B.Q6_K.gguf`** | `Q6_K` GGUF | `21.88 GiB` | 36–48 GB+ | Lighter footprint (`~150+ tok/s`) with minimal quality delta |
-| **`Ergotamine-Coder-26B-A3B.Q4_K_M.gguf`** | `Q4_K_M` GGUF | `16.28 GiB` | 24–36 GB+ | Compact deployment (`~165+ tok/s`) for 24–36 GB Macs |
+| **`Ergotamine-Coder-26B-A3B.Q8_0.gguf`** *(flagship)* | `Q8_0` GGUF | `25.91 GiB` | 48-64 GB+ | Near-lossless daily driver (`146.2 tok/s` D3 · `100-131 tok/s` agentic) |
+| **`Ergotamine-Coder-26B-A3B.Q6_K.gguf`** | `Q6_K` GGUF | `21.88 GiB` | 36-48 GB+ | Lighter footprint (`~150+ tok/s`) with minimal quality delta |
+| **`Ergotamine-Coder-26B-A3B.Q4_K_M.gguf`** | `Q4_K_M` GGUF | `16.28 GiB` | 24-36 GB+ | Compact deployment (`~165+ tok/s`) for 24-36 GB Macs |
 | **`lora/`** (`adapter_model.safetensors`) | BF16 PEFT (`r=32`) | `3.02 GiB` | Merge / research | Reproducible pure-CPU merge onto `thinkingmachines/Inkling-2-Mini` |
 
 ---
@@ -185,14 +185,14 @@ ergotamine/
 
 ## The Name & Molecular Emblem
 
-**Ergotamine** is a naturally occurring ergopeptine alkaloid — a compact, high-potency molecule built from a tetracyclic ergoline core fused via an amide bridge to a cyclol tripeptide. Our emblem renders its verified skeletal structure with the ergoline tetracycle on the left and the cyclol-tripeptide on the right, preserving all six natural chiral stereocenters.
+**Ergotamine** is a naturally occurring ergopeptine alkaloid - a compact, high-potency molecule built from a tetracyclic ergoline core fused via an amide bridge to a cyclol tripeptide. Our emblem renders its verified skeletal structure with the ergoline tetracycle on the left and the cyclol-tripeptide on the right, preserving all six natural chiral stereocenters.
 
 ---
 
 ## Licensing, Attribution & Trademarks
 
 - **Pipeline code & distilled weights:** Apache License 2.0 (see [`LICENSE`](LICENSE)). `unsloth` (Apache 2.0) and `unsloth-zoo` (AGPL-3.0) are referenced strictly as external training dependencies and are not vendored.
-- **Student base model:** [`thinkingmachines/Inkling-2-Mini`](https://huggingface.co/thinkingmachines/Inkling-2-Mini) by Thinking Machines Lab, Inc. — **Apache 2.0**, subject to the [Thinking Machines Model Acceptable Use Policy](https://thinkingmachines.ai/model-acceptable-use-policy/).
+- **Student base model:** [`thinkingmachines/Inkling-2-Mini`](https://huggingface.co/thinkingmachines/Inkling-2-Mini) by Thinking Machines Lab, Inc. - **Apache 2.0**, subject to the [Thinking Machines Model Acceptable Use Policy](https://thinkingmachines.ai/model-acceptable-use-policy/).
 - **Teacher model:** `Amazon-FMR/Ergo` ([Amazon Ergo Open-Weights License](https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md), Dec 1, 2026). **Raw `Ergo` trajectories are kept private and are not published; only distilled weights are released.**
 - **Auxiliary public datasets:** Incorporates filtered permissive-license subsets of [`nebius/SWE-rebench-V2`](https://huggingface.co/datasets/nebius/SWE-rebench-V2) (CC-BY-4.0) and [`nvidia/Open-SWE-Traces`](https://huggingface.co/datasets/nvidia/Open-SWE-Traces) (CC-BY-4.0, permissive open-weight splits only).
 - **Trademarks (Apache 2.0 §6):** Model weights and code released under Apache License 2.0 do not grant permission to use Remergent Sky LLC trademarks, logos, or brand lockups for third-party branding or endorsement.
