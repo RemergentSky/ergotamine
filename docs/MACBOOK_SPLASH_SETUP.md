@@ -37,3 +37,7 @@ If agents on a remote Linux workstation need to call your Mac's local Splash ser
 ```bash
 ssh -N -o ServerAliveInterval=30 -R 127.0.0.1:18001:127.0.0.1:8001 <remote-host>
 ```
+
+---
+
+<sub>&copy; 2026 Remergent Sky LLC &middot; Remergent Sky and CRAFT MODEL DISTILLERY™ are trademarks of Remergent Sky LLC. Apple Silicon is a trademark of Apple Inc.</sub>

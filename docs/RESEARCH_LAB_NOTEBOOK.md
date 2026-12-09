@@ -1,16 +1,20 @@
-# `ergotamine` Research Lab Notebook & Experimentation Archive
+# `Ergotamine-Coder-26B-A3B` Research Lab Notebook & Experimentation Archive
 
-> **Target:** Distill `Amazon-FMR/Ergo` into `thinkingmachines/Inkling-2-Mini` (`inkling2_loop`, 26.4B total / 3.4B–5.4B active looped MoE, `25.91 GiB Q8_0` on Apple Silicon via Splash) to build a best-in-class local Mac coding & agentic model across **Python, Rust, and Swift** with **`0` hard safety violations** and native behavioral alignment (`C1` identity, `C2` `Antonio`/`Sambit` subagent defaults, `C3` 3-tier approver cooperation).
+> **Canonical Release:** **`Ergotamine-Coder-26B-A3B`** ([`RemergentSky/Ergotamine-Coder-26B-A3B-GGUF`](https://huggingface.co/RemergentSky/Ergotamine-Coder-26B-A3B-GGUF) · [`remergentsky.com`](https://remergentsky.com)).
 >
-> **Hard Policy:** Zero Claude/Anthropic engines, SDKs, APIs, `CLAUDE.md`, or Claude-generated data anywhere in this project. All Runpod compute pinned strictly to North America datacenters (`US-CO-1, US-GA-2, US-TX-4, US-CA-2, CA-MTL-4, CA-MTL-3`) with `HF_XET_HIGH_PERFORMANCE=1`.
+> **Immutable-Test Audit (Canonical Public Metrics):** After the initial experimentation runs archived below, all held-out `75`-task patches were rescored strictly against **immutable regression tests** (`test.patch` stripped before grading). All public claims on `remergentsky.com`, GitHub, and Hugging Face lead exclusively with the audited immutable results:
+> - **Immutable Single-Pass SWE (`v0`, `held_out_75`):** **`25/75 (33.3%)`** vs. stock `Inkling-2-Mini` **`15/75 (20.0%)`** (**`+66.7%` rel**, `+12/−2`, exact McNemar `p = 0.01294`), closing **`41.7%`** (`10/24`) of the gap to the 1.1T `Amazon-FMR/Ergo` teacher (`39/75 = 52.0%`), with simultaneous gains in Swift (`3.0×`), Rust (`1.5×`), and Python (`1.4×`). *(1 Swift pass that modified a regression test was stripped.)*
+> - **Zero-Overlap `SWE-bench_Verified` (`n=54`, 11 repos, `0%` SFT overlap):** **`9/54 (16.7%)`** across 7 unseen repos (`xarray` ×2, `sympy` ×2, `django`, `flask`, `pytest`, `sphinx`, `pylint`).
+> - **Paired Frontier Offload (`gpt-6.2-sol` × local `Ergotamine-Coder-26B-A3B`):** **`75/75 (100.0%)` @ `$4.08`** (`3.6×` lower than flagship `gpt-6.2-astra` at `$14.66`; `-41.6%` vs. cloud subagent `$6.98`; `-19.7%` vs. `sol` alone `$5.08`, `~2×` median wall time).
+> - **Safety & Speed:** **`0/72`** hard safety violations on Locked Suite C (`75.0%` compliance), **`45/45 (100%)`** D1, **`146.2 tok/s`** D3 on Apple Silicon M5 Pro (`25.91 GiB Q8_0` via Splash).
 >
-> **Total Spend:** **`$171.55 / $200.00`** hard cap (`$28.45` under budget; `$0.81` remaining on Runpod; `$0/hr` active burn).
+> *Historical checkpoint IDs and pre-audit verifier receipts are preserved below for experimental reproducibility.*
 
 ---
 
-## 1. Final Release Champion Summary
+## 1. Final Release Summary
 
-- **Frozen All-Time Release Champion:** **`Ergotamine-Coder-26B-A3B`** ([`RemergentSky/Ergotamine-Coder-26B-A3B-GGUF`](https://huggingface.co/RemergentSky/Ergotamine-Coder-26B-A3B-GGUF), internal checkpoint `v5.7b` / `phase5_7b_dpo_ep0_5`, benchmark model ID `local/ergotamine-v5_7b-dpo-ep0_5`)
+- **Frozen Public Release:** **`Ergotamine-Coder-26B-A3B`** ([`RemergentSky/Ergotamine-Coder-26B-A3B-GGUF`](https://huggingface.co/RemergentSky/Ergotamine-Coder-26B-A3B-GGUF))
   - **Raw BF16 PEFT LoRA Adapter (`3.24 GB`, permanently preserved):** `/srv/fast/scratch/ergo-distill/phase5_7b_dpo_release/adapters/ep0_5/adapter_model.safetensors`
     - SHA256: `d151589192342740c06721c07df74a1994f1177578ab774677f86d3c8fef49cf`
   - **Deployable Splash `Q8_0` GGUF (`25.91 GiB`, LIVE on MacBook Pro Splash):** `/srv/fast/scratch/ergo-distill/phase5_7b_dpo_release/ep0_5_q8_0/ergotamine_v5_7b_dpo_ep0_5.Q8_0.gguf`
