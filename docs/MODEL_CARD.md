@@ -136,6 +136,10 @@ Point your local OpenAI-compatible provider at `http://127.0.0.1:8001/v1` with m
 
 All runs were evaluated locally on an **M5 Pro MacBook Pro (64 GB)** serving identical `25.91 GiB Q8_0` GGUFs via **Splash** (`$0.00/token`) inside deterministic Docker verifiers.
 
+<p align="center">
+  <img src="assets/ergotamine-uplift-75.png" alt="Held-out 75-task coding uplift: Ergotamine-Coder-26B-A3B vs stock Inkling-2-Mini on pure v0 single-pass (+73.3% rel) and identical ACI v1 + k=3 harness (62.7%, 4.0x Hard)" width="100%" />
+</p>
+
 ### Pure Single-Pass SWE (`v0` Harness — Apples-to-Apples Weights Uplift)
 
 | Model (`Q8_0` via Splash) | Python (`30`) | Rust (`25`) | Swift (`20`) | **Overall (`75`)** | Paired McNemar | Tool Err/Turn | Decode (`tok/s`) |

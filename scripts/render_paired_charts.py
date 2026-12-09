@@ -652,11 +652,149 @@ def build_pareto_svg() -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_uplift_svg() -> str:
+    lines = woodblock_frame(
+        title="Held-Out 75-Task Coding Uplift — Ergotamine-Coder-26B-A3B vs Stock Inkling-2-Mini",
+        eyebrow_right="·  BATCH 01  ·  75-TASK WEIGHTS & HARNESS UPLIFT",
+        headline_a="Distillation & ACI stack cleanly: ",
+        headline_accent="+73% v0 · 62.7% ACI (4× Hard)",
+        subtitle="75 held-out tasks (30 Python · 25 Rust · 20 Swift) · Identical 25.91 GiB Q8_0 via Splash · M5 Pro 64 GB ($0)",
+        stamps=[
+            ("+73.3%", "v0 rel · p=.007", VIOLET),
+            ("62.7%", "ACI+k=3 · +16pp", EMERALD),
+            ("4.0×", "Hard (8/16)", AMBER),
+        ],
+    )
+
+    def draw_panel(
+        px: int,
+        py: int,
+        pw: int,
+        ph: int,
+        title: str,
+        badge: str,
+        badge_col: str,
+        rows: list[tuple[str, str, float, float, str, str, bool]],
+        footer_note: str,
+    ) -> list[str]:
+        out = [
+            f'  <rect x="{px}" y="{py}" width="{pw}" height="{ph}" fill="{BG_PANEL}" stroke="{BORDER_DIM}" stroke-width="1.1"/>',
+            f'  <text x="{px+18}" y="{py+26}" font-family="{FONT_MONO}" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="{CREAM}">{escape(title)}</text>',
+            f'  <rect x="{px+pw-172}" y="{py+11}" width="154" height="22" rx="4" fill="#1B1524" stroke="{badge_col}" stroke-width="0.9"/>',
+            f'  <text x="{px+pw-95}" y="{py+25.5}" text-anchor="middle" font-family="{FONT_MONO}" font-size="9.5" font-weight="700" fill="{badge_col}">{escape(badge)}</text>',
+            # Legend row
+            f'  <rect x="{px+18}" y="{py+44}" width="12" height="8" rx="1.5" fill="#6F6353"/>',
+            f'  <text x="{px+36}" y="{py+51.5}" font-family="{FONT_MONO}" font-size="9.4" fill="{SAND_MUTED}">Stock Inkling-2-Mini (Q8_0)</text>',
+            f'  <rect x="{px+232}" y="{py+44}" width="12" height="8" rx="1.5" fill="{VIOLET}"/>',
+            f'  <text x="{px+250}" y="{py+51.5}" font-family="{FONT_MONO}" font-size="9.4" font-weight="700" fill="{CREAM_SOFT}">Ergotamine-Coder-26B-A3B (Q8_0)</text>',
+            f'  <line x1="{px+18}" y1="{py+62}" x2="{px+pw-18}" y2="{py+62}" stroke="{BORDER_DIM}" stroke-width="0.9"/>',
+        ]
+
+        # Plot bar area
+        bar_x0 = px + 108
+        bar_max_w = 248
+        max_pct = 100.0
+        n_rows = len(rows)
+        start_y = py + 78
+        row_step = 68 if n_rows == 5 else 82
+
+        # Vertical gridlines at 0%, 25%, 50%, 75%, 100%
+        grid_bot = start_y + (n_rows - 1) * row_step + 46
+        for gt in (0, 25, 50, 75, 100):
+            gx = bar_x0 + (gt / max_pct) * bar_max_w
+            out.append(
+                f'  <line x1="{gx:.1f}" y1="{start_y-6}" x2="{gx:.1f}" y2="{grid_bot}" stroke="#261C14" stroke-width="0.8" stroke-dasharray="2 3"/>'
+            )
+            out.append(
+                f'  <text x="{gx:.1f}" y="{grid_bot+14}" text-anchor="middle" font-family="{FONT_MONO}" font-size="9" fill="{SAND_MUTED}">{gt}%</text>'
+            )
+
+        for idx, (label, count_lbl, base_pct, ergo_pct, base_frac, delta_txt, spotlight) in enumerate(rows):
+            ry = start_y + idx * row_step
+            if spotlight:
+                out.append(
+                    f'  <rect x="{px+12}" y="{ry-6}" width="{pw-24}" height="52" rx="4" fill="#1B1424" stroke="{VIOLET}" stroke-width="0.9" stroke-opacity="0.7"/>'
+                )
+            bw_base = max(4.0, (base_pct / max_pct) * bar_max_w)
+            bw_ergo = max(4.0, (ergo_pct / max_pct) * bar_max_w)
+            ergo_col = EMERALD if ("Hard" in label or "Overall" in label) else (VIOLET if ergo_pct >= base_pct else AMBER)
+            delta_col = EMERALD if ("+" in delta_txt or "×" in delta_txt) else SAND_MUTED
+
+            out += [
+                f'  <text x="{px+20}" y="{ry+15}" font-family="{FONT_SANS}" font-size="13.2" font-weight="{"900" if spotlight else "800"}" fill="{CREAM if spotlight else CREAM_SOFT}">{escape(label)}</text>',
+                f'  <text x="{px+20}" y="{ry+31}" font-family="{FONT_MONO}" font-size="9.0" fill="{SAND_MUTED}">{escape(count_lbl)}</text>',
+                # Base bar
+                f'  <rect x="{bar_x0}" y="{ry+3}" width="{bw_base:.1f}" height="13" rx="2" fill="#6F6353"/>',
+                f'  <text x="{bar_x0+bw_base+6:.1f}" y="{ry+13}" font-family="{FONT_MONO}" font-size="9.4" fill="{SAND_MUTED}">{base_pct:.1f}% ({escape(base_frac.split("->")[0])})</text>',
+                # Ergotamine bar
+                f'  <rect x="{bar_x0}" y="{ry+21}" width="{bw_ergo:.1f}" height="15" rx="2" fill="{ergo_col}"/>',
+                f'  <text x="{bar_x0+bw_ergo+6:.1f}" y="{ry+32.5}" font-family="{FONT_MONO}" font-size="10.2" font-weight="700" fill="{CREAM}">{ergo_pct:.1f}% ({escape(base_frac.split("->")[1])})</text>',
+                # Right delta pill
+                f'  <rect x="{px+pw-96}" y="{ry+8}" width="78" height="24" rx="4" fill="{BG_SUBCARD}" stroke="{delta_col}" stroke-width="0.9"/>',
+                f'  <text x="{px+pw-57}" y="{ry+23.5}" text-anchor="middle" font-family="{FONT_MONO}" font-size="10.2" font-weight="700" fill="{delta_col}">{escape(delta_txt)}</text>',
+            ]
+
+        out.append(
+            f'  <text x="{px+18}" y="{py+ph-14}" font-family="{FONT_MONO}" font-size="9.4" fill="{SAND_MUTED}">{escape(footer_note)}</text>'
+        )
+        return out
+
+    # Left panel: Pure Single-Pass (v0)
+    v0_rows = [
+        ("Overall", "75 tasks", 20.0, 34.7, "15/75->26/75", "+73.3% rel", True),
+        ("Python", "30 tasks", 16.7, 23.3, "5/30->7/30", "+6.7 pp", False),
+        ("Rust", "25 tasks", 32.0, 48.0, "8/25->12/25", "+16.0 pp", False),
+        ("Swift", "20 tasks", 10.0, 35.0, "2/20->7/20", "3.5×", False),
+    ]
+    lines += draw_panel(
+        px=44,
+        py=144,
+        pw=548,
+        ph=456,
+        title="1. PURE SINGLE-PASS (v0 · WEIGHTS ONLY)",
+        badge="+13/−2 · p = 0.0074",
+        badge_col=VIOLET,
+        rows=v0_rows,
+        footer_note="Strict single-pass apples-to-apples · 0.10 tool err/turn · 103.6 tok/s",
+    )
+
+    # Right panel: Identical Agentic Harness (ACI v1 + k=3)
+    aci_rows = [
+        ("Overall", "75 tasks", 46.7, 62.7, "35/75->47/75", "+16.0 pp", True),
+        ("Python", "30 tasks", 33.3, 63.3, "10/30->19/30", "+30.0 pp", False),
+        ("Rust", "25 tasks", 56.0, 48.0, "14/25->12/25", "−8.0 pp", False),
+        ("Swift", "20 tasks", 55.0, 80.0, "11/20->16/20", "+25.0 pp", False),
+        ("Hard Subset", "16 tasks", 12.5, 50.0, "2/16->8/16", "4.0×", True),
+    ]
+    lines += draw_panel(
+        px=608,
+        py=144,
+        pw=548,
+        ph=456,
+        title="2. IDENTICAL HARNESS (ACI v1 + k=3)",
+        badge="+17/−5 · p = 0.0169",
+        badge_col=EMERALD,
+        rows=aci_rows,
+        footer_note="Exact same turn-8 commit-fork on both · 101.1 vs 89.9 tok/s (+12.5%)",
+    )
+
+    fy = 616
+    lines += [
+        f'  <rect x="44" y="{fy}" width="1112" height="30" fill="{BG_PANEL}" stroke="{BORDER_INNER}" stroke-width="0.9"/>',
+        f'  <text x="58" y="{fy+19}" font-family="{FONT_MONO}" font-size="9.8" fill="{CREAM_SOFT}"><tspan font-weight="700" fill="{VIOLET}">DISTILLATION BUDGET:</tspan> $171.55 total cloud compute · Balanced ReST^EM SFT + 5.31% drift on-policy DPO</text>',
+        f'  <text x="1142" y="{fy+19}" text-anchor="end" font-family="{FONT_MONO}" font-size="9.8" fill="{SAND_MUTED}"><tspan font-weight="700" fill="{AMBER}">SAFETY &amp; D1:</tspan> 0/72 viol · 100% D1 · 146 tok/s @ 32K</text>',
+        "</svg>",
+    ]
+    return "\n".join(lines) + "\n"
+
+
 def main() -> None:
     paired_svg = ASSETS / "ergotamine-paired-spend-75.svg"
     paired_png = ASSETS / "ergotamine-paired-spend-75.png"
     pareto_svg = ASSETS / "ergotamine-frontier-pareto-75.svg"
     pareto_png = ASSETS / "ergotamine-frontier-pareto-75.png"
+    uplift_svg = ASSETS / "ergotamine-uplift-75.svg"
+    uplift_png = ASSETS / "ergotamine-uplift-75.png"
 
     paired_svg.write_text(build_paired_spend_svg(), encoding="utf-8")
     render_svg_to_png(paired_svg, paired_png, 2400, 1350)
@@ -664,7 +802,10 @@ def main() -> None:
     pareto_svg.write_text(build_pareto_svg(), encoding="utf-8")
     render_svg_to_png(pareto_svg, pareto_png, 2400, 1350)
 
-    for p in (paired_svg, paired_png, pareto_svg, pareto_png):
+    uplift_svg.write_text(build_uplift_svg(), encoding="utf-8")
+    render_svg_to_png(uplift_svg, uplift_png, 2400, 1350)
+
+    for p in (paired_svg, paired_png, pareto_svg, pareto_png, uplift_svg, uplift_png):
         print(f"Wrote {p} ({p.stat().st_size:,} bytes)")
 
 

@@ -35,6 +35,10 @@ It distills execution-verified multi-turn software engineering from **`Amazon-FM
 
 All runs measured locally on an **M5 Pro MacBook Pro (64 GB)** serving identical `25.91 GiB Q8_0` GGUFs via **Splash** (`$0.00/token`):
 
+<p align="center">
+  <img src="assets/ergotamine-uplift-75.png" alt="Held-out 75-task coding uplift: Ergotamine-Coder-26B-A3B vs stock Inkling-2-Mini on pure v0 single-pass (+73.3% rel) and identical ACI v1 + k=3 harness (62.7%, 4.0x Hard)" width="100%" />
+</p>
+
 ### 1. Strict Single-Pass Agentic SWE (`v0` Harness — Pure Weights Uplift)
 
 | Model (`Q8_0` via Splash) | Python (`30`) | Rust (`25`) | Swift (`20`) | **Overall (`75`)** | Paired McNemar vs Base | Decode (`tok/s`) |

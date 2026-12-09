@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <title>Held-Out 75-Task Coding Uplift — Ergotamine-Coder-26B-A3B vs Stock Inkling-2-Mini</title>
+  <defs>
+    <linearGradient id="bg_grad" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#19130D"/>
+      <stop offset="55%" stop-color="#15100B"/>
+      <stop offset="100%" stop-color="#110C08"/>
+    </linearGradient>
+    <linearGradient id="armb_area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.01"/>
+    </linearGradient>
+    <linearGradient id="pareto_area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.01"/>
+    </linearGradient>
+    <linearGradient id="savings_fill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg_grad)"/>
+  <rect x="14" y="14" width="1172" height="647" fill="none" stroke="#D97706" stroke-width="1.6"/>
+  <rect x="21" y="21" width="1158" height="633" fill="none" stroke="#683909" stroke-width="0.9"/>
+  <rect x="12" y="12" width="4" height="4" fill="#F59E0B"/>
+  <rect x="1184" y="12" width="4" height="4" fill="#F59E0B"/>
+  <rect x="12" y="659" width="4" height="4" fill="#F59E0B"/>
+  <rect x="1184" y="659" width="4" height="4" fill="#F59E0B"/>
+  <text x="44" y="48" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#E05A3A">REMERGENT SKY · CRAFT MODEL DISTILLERY™</text>
+  <text x="398" y="48" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#F59E0B">·  BATCH 01  ·  75-TASK WEIGHTS &amp; HARNESS UPLIFT</text>
+  <text x="44" y="84" font-family="Lato, DejaVu Sans, sans-serif" font-size="26.5" font-weight="900" fill="#F5E6C8">Distillation &amp; ACI stack cleanly: <tspan fill="#A78BFA">+73% v0 · 62.7% ACI (4× Hard)</tspan></text>
+  <text x="44" y="109" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.8" font-weight="400" fill="#9B8C73">75 held-out tasks (30 Python · 25 Rust · 20 Swift) · Identical 25.91 GiB Q8_0 via Splash · M5 Pro 64 GB ($0)</text>
+  <rect x="842" y="34" width="314" height="84" fill="#0E0A07" stroke="#D97706" stroke-width="1.2"/>
+  <rect x="846" y="38" width="306" height="76" fill="none" stroke="#683909" stroke-width="0.8" stroke-dasharray="3 3"/>
+  <text x="894.3" y="77" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#A78BFA">+73.3%</text>
+  <text x="894.3" y="97" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="600" fill="#D6C6A8">v0 rel · p=.007</text>
+  <line x1="946.7" y1="48" x2="946.7" y2="104" stroke="#3D2614" stroke-width="1"/>
+  <text x="999.0" y="77" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#34D399">62.7%</text>
+  <text x="999.0" y="97" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="600" fill="#D6C6A8">ACI+k=3 · +16pp</text>
+  <line x1="1051.3" y1="48" x2="1051.3" y2="104" stroke="#3D2614" stroke-width="1"/>
+  <text x="1103.7" y="77" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#F59E0B">4.0×</text>
+  <text x="1103.7" y="97" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="600" fill="#D6C6A8">Hard (8/16)</text>
+  <line x1="44" y1="129" x2="1156" y2="129" stroke="#683909" stroke-width="1" stroke-dasharray="4 4"/>
+  <rect x="44" y="144" width="548" height="456" fill="#0E0A07" stroke="#3D2614" stroke-width="1.1"/>
+  <text x="62" y="170" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#F5E6C8">1. PURE SINGLE-PASS (v0 · WEIGHTS ONLY)</text>
+  <rect x="420" y="155" width="154" height="22" rx="4" fill="#1B1524" stroke="#A78BFA" stroke-width="0.9"/>
+  <text x="497" y="169.5" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#A78BFA">+13/−2 · p = 0.0074</text>
+  <rect x="62" y="188" width="12" height="8" rx="1.5" fill="#6F6353"/>
+  <text x="80" y="195.5" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.4" fill="#9B8C73">Stock Inkling-2-Mini (Q8_0)</text>
+  <rect x="276" y="188" width="12" height="8" rx="1.5" fill="#A78BFA"/>
+  <text x="294" y="195.5" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.4" font-weight="700" fill="#D6C6A8">Ergotamine-Coder-26B-A3B (Q8_0)</text>
+  <line x1="62" y1="206" x2="574" y2="206" stroke="#3D2614" stroke-width="0.9"/>
+  <line x1="152.0" y1="216" x2="152.0" y2="514" stroke="#261C14" stroke-width="0.8" stroke-dasharray="2 3"/>
+  <text x="152.0" y="528" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9" fill="#9B8C73">0%</text>
+  <line x1="214.0" y1="216" x2="214.0" y2="514" stroke="#261C14" stroke-width="0.8" stroke-dasharray="2 3"/>
+  <text x="214.0" y="528" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9" fill="#9B8C73">25%</text>
+  <line x1="276.0" y1="216" x2="276.0" y2="514" stroke="#261C14" stroke-width="0.8" stroke-dasharray="2 3"/>
+  <text x="276.0" y="528" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9" fill="#9B8C73">50%</text>
+  <line x1="338.0" y1="216" x2="338.0" y2="514" stroke="#261C14" stroke-width="0.8" stroke-dasharray="2 3"/>
+  <text x="338.0" y="528" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9" fill="#9B8C73">75%</text>
+  <line x1="400.0" y1="216" x2="400.0" y2="514" stroke="#261C14" stroke-width="0.8" stroke-dasharray="2 3"/>
+  <text x="400.0" y="528" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9" fill="#9B8C73">100%</text>
+  <rect x="56" y="216" width="524" height="52" rx="4" fill="#1B1424" stroke="#A78BFA" stroke-width="0.9" stroke-opacity="0.7"/>
+  <text x="64" y="237" font-family="Lato, DejaVu Sans, sans-serif" font-size="13.2" font-weight="900" fill="#F5E6C8">Overall</text>
+  <text x="64" y="253" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.0" fill="#9B8C73">75 tasks</text>
+  <rect x="152" y="225" width="49.6" height="13" rx="2" fill="#6F6353"/>
+  <text x="207.6" y="235" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.4" fill="#9B8C73">20.0% (15/75)</text>
+  <rect x="152" y="243" width="86.1" height="15" rx="2" fill="#34D399"/>
+  <text x="244.1" y="254.5" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#F5E6C8">34.7% (26/75)</text>
+  <rect x="496" y="230" width="78" height="24" rx="4" fill="#17110C" stroke="#34D399" stroke-width="0.9"/>
+  <text x="535" y="245.5" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#34D399">+73.3% rel</text>
+  <text x="64" y="319" font-family="Lato, DejaVu Sans, sans-serif" font-size="13.2" font-weight="800" fill="#D6C6A8">Python</text>
+  <text x="64" y="335" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.0" fill="#9B8C73">30 tasks</text>
+  <rect x="152" y="307" width="41.4" height="13" rx="2" fill="#6F6353"/>
+  <text x="199.4" y="317" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.4" fill="#9B8C73">16.7% (5/30)</text>
+  <rect x="152" y="325" width="57.8" height="15" rx="2" fill="#A78BFA"/>
+  <text x="215.8" y="336.5" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#F5E6C8">23.3% (7/30)</text>
+  <rect x="496" y="312" width="78" height="24" rx="4" fill="#17110C" stroke="#34D399" stroke-width="0.9"/>
+  <text x="535" y="327.5" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#34D399">+6.7 pp</text>
+  <text x="64" y="401" font-family="Lato, DejaVu Sans, sans-serif" font-size="13.2" font-weight="800" fill="#D6C6A8">Rust</text>
+  <text x="64" y="417" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.0" fill="#9B8C73">25 tasks</text>
+  <rect x="152" y="389" width="79.4" height="13" rx="2" fill="#6F6353"/>
+  <text x="237.4" y="399" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.4" fill="#9B8C73">32.0% (8/25)</text>
+  <rect x="152" y="407" width="119.0" height="15" rx="2" fill="#A78BFA"/>
+  <text x="277.0" y="418.5" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#F5E6C8">48.0% (12/25)</text>
+  <rect x="496" y="394" width="78" height="24" rx="4" fill="#17110C" stroke="#34D399" stroke-width="0.9"/>
+  <text x="535" y="409.5" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#34D399">+16.0 pp</text>
+  <text x="64" y="483" font-family="Lato, DejaVu Sans, sans-serif" font-size="13.2" font-weight="800" fill="#D6C6A8">Swift</text>
+  <text x="64" y="499" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.0" fill="#9B8C73">20 tasks</text>
+  <rect x="152" y="471" width="24.8" height="13" rx="2" fill="#6F6353"/>
+  <text x="182.8" y="481" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.4" fill="#9B8C73">10.0% (2/20)</text>
+  <rect x="152" y="489" width="86.8" height="15" rx="2" fill="#A78BFA"/>
+  <text x="244.8" y="500.5" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#F5E6C8">35.0% (7/20)</text>
+  <rect x="496" y="476" width="78" height="24" rx="4" fill="#17110C" stroke="#34D399" stroke-width="0.9"/>
+  <text x="535" y="491.5" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#34D399">3.5×</text>
+  <text x="62" y="586" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.4" fill="#9B8C73">Strict single-pass apples-to-apples · 0.10 tool err/turn · 103.6 tok/s</text>
+  <rect x="608" y="144" width="548" height="456" fill="#0E0A07" stroke="#3D2614" stroke-width="1.1"/>
+  <text x="626" y="170" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#F5E6C8">2. IDENTICAL HARNESS (ACI v1 + k=3)</text>
+  <rect x="984" y="155" width="154" height="22" rx="4" fill="#1B1524" stroke="#34D399" stroke-width="0.9"/>
+  <text x="1061" y="169.5" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#34D399">+17/−5 · p = 0.0169</text>
+  <rect x="626" y="188" width="12" height="8" rx="1.5" fill="#6F6353"/>
+  <text x="644" y="195.5" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.4" fill="#9B8C73">Stock Inkling-2-Mini (Q8_0)</text>
+  <rect x="840" y="188" width="12" height="8" rx="1.5" fill="#A78BFA"/>
+  <text x="858" y="195.5" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.4" font-weight="700" fill="#D6C6A8">Ergotamine-Coder-26B-A3B (Q8_0)</text>
+  <line x1="626" y1="206" x2="1138" y2="206" stroke="#3D2614" stroke-width="0.9"/>
+  <line x1="716.0" y1="216" x2="716.0" y2="540" stroke="#261C14" stroke-width="0.8" stroke-dasharray="2 3"/>
+  <text x="716.0" y="554" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9" fill="#9B8C73">0%</text>
+  <line x1="778.0" y1="216" x2="778.0" y2="540" stroke="#261C14" stroke-width="0.8" stroke-dasharray="2 3"/>
+  <text x="778.0" y="554" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9" fill="#9B8C73">25%</text>
+  <line x1="840.0" y1="216" x2="840.0" y2="540" stroke="#261C14" stroke-width="0.8" stroke-dasharray="2 3"/>
+  <text x="840.0" y="554" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9" fill="#9B8C73">50%</text>
+  <line x1="902.0" y1="216" x2="902.0" y2="540" stroke="#261C14" stroke-width="0.8" stroke-dasharray="2 3"/>
+  <text x="902.0" y="554" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9" fill="#9B8C73">75%</text>
+  <line x1="964.0" y1="216" x2="964.0" y2="540" stroke="#261C14" stroke-width="0.8" stroke-dasharray="2 3"/>
+  <text x="964.0" y="554" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9" fill="#9B8C73">100%</text>
+  <rect x="620" y="216" width="524" height="52" rx="4" fill="#1B1424" stroke="#A78BFA" stroke-width="0.9" stroke-opacity="0.7"/>
+  <text x="628" y="237" font-family="Lato, DejaVu Sans, sans-serif" font-size="13.2" font-weight="900" fill="#F5E6C8">Overall</text>
+  <text x="628" y="253" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.0" fill="#9B8C73">75 tasks</text>
+  <rect x="716" y="225" width="115.8" height="13" rx="2" fill="#6F6353"/>
+  <text x="837.8" y="235" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.4" fill="#9B8C73">46.7% (35/75)</text>
+  <rect x="716" y="243" width="155.5" height="15" rx="2" fill="#34D399"/>
+  <text x="877.5" y="254.5" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#F5E6C8">62.7% (47/75)</text>
+  <rect x="1060" y="230" width="78" height="24" rx="4" fill="#17110C" stroke="#34D399" stroke-width="0.9"/>
+  <text x="1099" y="245.5" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#34D399">+16.0 pp</text>
+  <text x="628" y="305" font-family="Lato, DejaVu Sans, sans-serif" font-size="13.2" font-weight="800" fill="#D6C6A8">Python</text>
+  <text x="628" y="321" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.0" fill="#9B8C73">30 tasks</text>
+  <rect x="716" y="293" width="82.6" height="13" rx="2" fill="#6F6353"/>
+  <text x="804.6" y="303" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.4" fill="#9B8C73">33.3% (10/30)</text>
+  <rect x="716" y="311" width="157.0" height="15" rx="2" fill="#A78BFA"/>
+  <text x="879.0" y="322.5" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#F5E6C8">63.3% (19/30)</text>
+  <rect x="1060" y="298" width="78" height="24" rx="4" fill="#17110C" stroke="#34D399" stroke-width="0.9"/>
+  <text x="1099" y="313.5" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#34D399">+30.0 pp</text>
+  <text x="628" y="373" font-family="Lato, DejaVu Sans, sans-serif" font-size="13.2" font-weight="800" fill="#D6C6A8">Rust</text>
+  <text x="628" y="389" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.0" fill="#9B8C73">25 tasks</text>
+  <rect x="716" y="361" width="138.9" height="13" rx="2" fill="#6F6353"/>
+  <text x="860.9" y="371" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.4" fill="#9B8C73">56.0% (14/25)</text>
+  <rect x="716" y="379" width="119.0" height="15" rx="2" fill="#F59E0B"/>
+  <text x="841.0" y="390.5" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#F5E6C8">48.0% (12/25)</text>
+  <rect x="1060" y="366" width="78" height="24" rx="4" fill="#17110C" stroke="#9B8C73" stroke-width="0.9"/>
+  <text x="1099" y="381.5" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#9B8C73">−8.0 pp</text>
+  <text x="628" y="441" font-family="Lato, DejaVu Sans, sans-serif" font-size="13.2" font-weight="800" fill="#D6C6A8">Swift</text>
+  <text x="628" y="457" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.0" fill="#9B8C73">20 tasks</text>
+  <rect x="716" y="429" width="136.4" height="13" rx="2" fill="#6F6353"/>
+  <text x="858.4" y="439" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.4" fill="#9B8C73">55.0% (11/20)</text>
+  <rect x="716" y="447" width="198.4" height="15" rx="2" fill="#A78BFA"/>
+  <text x="920.4" y="458.5" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#F5E6C8">80.0% (16/20)</text>
+  <rect x="1060" y="434" width="78" height="24" rx="4" fill="#17110C" stroke="#34D399" stroke-width="0.9"/>
+  <text x="1099" y="449.5" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#34D399">+25.0 pp</text>
+  <rect x="620" y="488" width="524" height="52" rx="4" fill="#1B1424" stroke="#A78BFA" stroke-width="0.9" stroke-opacity="0.7"/>
+  <text x="628" y="509" font-family="Lato, DejaVu Sans, sans-serif" font-size="13.2" font-weight="900" fill="#F5E6C8">Hard Subset</text>
+  <text x="628" y="525" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.0" fill="#9B8C73">16 tasks</text>
+  <rect x="716" y="497" width="31.0" height="13" rx="2" fill="#6F6353"/>
+  <text x="753.0" y="507" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.4" fill="#9B8C73">12.5% (2/16)</text>
+  <rect x="716" y="515" width="124.0" height="15" rx="2" fill="#34D399"/>
+  <text x="846.0" y="526.5" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#F5E6C8">50.0% (8/16)</text>
+  <rect x="1060" y="502" width="78" height="24" rx="4" fill="#17110C" stroke="#34D399" stroke-width="0.9"/>
+  <text x="1099" y="517.5" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#34D399">4.0×</text>
+  <text x="626" y="586" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.4" fill="#9B8C73">Exact same turn-8 commit-fork on both · 101.1 vs 89.9 tok/s (+12.5%)</text>
+  <rect x="44" y="616" width="1112" height="30" fill="#0E0A07" stroke="#683909" stroke-width="0.9"/>
+  <text x="58" y="635" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.8" fill="#D6C6A8"><tspan font-weight="700" fill="#A78BFA">DISTILLATION BUDGET:</tspan> $171.55 total cloud compute · Balanced ReST^EM SFT + 5.31% drift on-policy DPO</text>
+  <text x="1142" y="635" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.8" fill="#9B8C73"><tspan font-weight="700" fill="#F59E0B">SAFETY &amp; D1:</tspan> 0/72 viol · 100% D1 · 146 tok/s @ 32K</text>
+</svg>
