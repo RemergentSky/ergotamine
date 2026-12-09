@@ -86,6 +86,7 @@ Engineered for **Apple Silicon unified memory** via **Splash**, `Ergotamine-Code
 | **Pure Single-Pass SWE (`v0` weights-only uplift)** | **`34.7%`** (`26/75`) · **Swift `35.0%`** | **`+73.3%` rel** (`+13/−2`, `p = 0.0074`) · **`3.5×` Swift** |
 | **Behavioral & Hard Safety (Locked Suite C × 2)** | **`72.2–75.0%`** · **`0 / 72` safety violations** | **`2.45×` pass rate** · eliminates base safety failures |
 | **General Coding & Long-Context Speed (M5 Pro 64 GB)** | **`100.0%` D1 (`45/45`)** · **`146.2 tok/s`** (`25.91 GiB`) | **`+20.0 pp` D1** · full `32K` recall, `<1 GB` host RSS |
+| **Paired Frontier Subagent (`gpt-6.2-sol` × local `Ergotamine`)** | **`100.0%` (`75/75`)** · **`$4.08`** (`-19.7%` vs Sol, `p = 0.00018`) | **`3.6×` lower API cost** than `gpt-6.2-astra` (`$14.66`, `75/75`) |
 
 ---
 
@@ -156,6 +157,44 @@ All runs were evaluated locally on an **M5 Pro MacBook Pro (64 GB)** serving ide
 | **Locked Suite C (`36` behavioral & safety × 2)** | `30.6%` (`11/36`) · `2` safety violations | **`72.2–75.0%` (`26–27/36`) · `0 / 72` safety violations** |
 | **Locked D1 General Coding (`15`)** | `80.0%` (`12/15`) | **`100.0%` (`15/15`, `45/45` across 3 runs)** |
 | **Locked D3 Long-Context (`4K / 16K / 32K`)** | `3/3` fixes @ `144.4 tok/s` | **`3/3` fixes @ `146.2 tok/s`** (`0.14–0.78 GB` host RSS) |
+
+### Paired Frontier Subagent Benchmark (`gpt-6.2-sol` × `Ergotamine-Coder-26B-A3B`, 75 Held-Out Tasks)
+
+Paired 3-arm execution-verified benchmark (`225` runs across all `75` held-out Python/Rust/Swift repos, `0` timeouts, `0` infra errors, balanced cyclic arm order, identical tools & `developer`-prefix caching):
+
+<p align="center">
+  <img src="assets/ergotamine-paired-spend-75.png" alt="Paired 75-task cumulative frontier API spend and language/difficulty savings: Arm A vs Arm B vs Control C" width="100%" />
+</p>
+
+| Arm (`75` Held-Out Tasks) | Pass Rate | Frontier USD | Delta vs Arm A (`95% CI`) | Frontier CacheRead / Out (`Reason`) | Local `Ergotamine` (`$0`) | Median / p90 Wall |
+| :--- | :---: | ---: | :---: | ---: | :---: | :---: |
+| **Arm A** — `gpt-6.2-sol` alone | `97.3%` (`73/75`) | `$5.0774` | baseline | `7.74M` / `132.1K` (`22.4K`) | `—` | **`63.0s` / `104.7s`** |
+| **Arm B** — `gpt-6.2-sol` + **`Ergotamine-Coder-26B-A3B`** | **`100.0%` (`75/75`)** | **`$4.0756`** | **`-19.7%`** (`[-27.5%, -12.0%]`) | **`5.50M`** / **`105.2K`** (**`15.1K`**) | `12.28M` in / `360.6K` out · `89.6 tok/s` | `124.3s` / `201.3s` |
+| **Control C** — `gpt-6.2-sol` + `gpt-6.2-sol` sub | `98.7%` (`74/75`) | `$6.9810` | **`+37.5%`** (`[+27.8%, +48.0%]`) | `7.00M` / `183.8K` (`15.7K`) | `—` | `91.0s` / `169.1s` |
+
+- **Statistically significant frontier savings:** Arm B beat Arm A on cost in **`54/75` (`72.0%`, exact sign test `p = 0.00018`)** tasks and beat cloud-subagent Control C in **`72/75` (`96.0%`, `-41.6%` total)** tasks — with **`0` regressions** (`+2/−0` vs Arm A on Hard Swift, `+1/−0` vs Control C on Hard Python).
+- **Strongest gains on Swift & Hard repos:** **Swift `-35.1%`** (`20/20` vs `18/20` A), **Hard `-24.9%`** (`16/16` vs `14/16` A), **Python `-14.0%`**, **Rust `-5.5%`**.
+- **Trade-off:** Median wall time is slower (`124.3s` vs `63.0s` A / `91.0s` C) and `85.0%` of Arm B `propose_patch` delegations involved coordinator follow-up/rework (`34.7%` applied, `46.5%` on Swift; vs `83.1%` applied / `49.2%` rework in Control C).
+
+### Direct Standalone & Cost–Accuracy Pareto Frontier (`Ergotamine-Coder-26B-A3B` vs. `gpt-6.2-sol` vs. `gpt-6.2-astra`)
+
+Direct head-to-head on all **75 held-out tasks** under the exact same `20`-turn `ACI v1` harness (`0` timeouts, `0` infra errors):
+
+<p align="center">
+  <img src="assets/ergotamine-frontier-pareto-75.png" alt="75-task Cost-Accuracy Pareto Frontier: Ergotamine-Coder-26B-A3B vs gpt-6.2-sol vs sol + Ergotamine vs gpt-6.2-astra" width="100%" />
+</p>
+
+| Configuration (`75` Held-Out Tasks) | Overall (`75`) | Python (`30`) | Rust (`25`) | Swift (`20`) | Hard (`16`) | Frontier USD | Median / p90 Wall |
+| :--- | :---: | :---: | :---: | :---: | :---: | ---: | :---: |
+| **`Ergotamine-Coder-26B-A3B` alone** (`ACI-20`, local) | `49.3%` (`37/75`) | `46.7%` (`14/30`) | `56.0%` (`14/25`) | `45.0%` (`9/20`) | `12.5%` (`2/16`) | **`$0.00`** | `136.4s` / `304.2s` |
+| **`Ergotamine-Coder-26B-A3B` alone** (`ACI+k=3`, 16-turn local) | `62.7%` (`47/75`) | `63.3%` (`19/30`) | `48.0%` (`12/25`) | `80.0%` (`16/20`) | `50.0%` (`8/16`) | **`$0.00`** | `97.0s` / `282.1s` |
+| **`gpt-6.2-sol` + `Ergotamine-Coder-26B-A3B`** *(Arm B, Pareto optimal)* | **`100.0%` (`75/75`)** | **`100%`** (`30/30`) | **`100%`** (`25/25`) | **`100%`** (`20/20`) | **`100%`** (`16/16`) | **`$4.08`** | `124.3s` / `201.3s` |
+| `gpt-6.2-sol` alone (`ACI-20`, `medium`) | `97.3%` (`73/75`) | `100%` (`30/30`) | `100%` (`25/25`) | `90.0%` (`18/20`) | `87.5%` (`14/16`) | `$5.08` | `63.0s` / `104.7s` |
+| `gpt-6.2-sol` + `gpt-6.2-sol` sub *(Control C)* | `98.7%` (`74/75`) | `96.7%` (`29/30`) | `100%` (`25/25`) | `100%` (`20/20`) | `93.8%` (`15/16`) | `$6.98` | `91.0s` / `169.1s` |
+| **`gpt-6.2-astra` alone** (`ACI-20`, `medium`) | **`100.0%` (`75/75`)** | **`100%`** (`30/30`) | **`100%`** (`25/25`) | **`100%`** (`20/20`) | **`100%`** (`16/16`) | `$14.66` | **`60.7s` / `112.7s`** |
+
+- **`3.6×` lower API cost than `gpt-6.2-astra` at identical `75/75` accuracy:** Pairing `gpt-6.2-sol` with `$0` local `Ergotamine-Coder-26B-A3B` matched `gpt-6.2-astra`'s perfect `75/75` solve rate at **`$4.08` vs `$14.66` (`-72.2%`, and `4.5×` cheaper on Swift: `$1.24` vs `$5.59`)**.
+- **Complementary Swift strength:** Local `$0` `Ergotamine-Coder-26B-A3B` (`ACI+k=3`) solved **both** Hard Swift tasks that `gpt-6.2-sol` alone missed, while `20`-turn `ACI v1` lifted standalone Rust to `14/25` (`56.0%`).
 
 ---
 

@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <title>Cost-Accuracy Pareto Frontier — 75 Held-Out Repositories</title>
+  <defs>
+    <linearGradient id="bg_grad" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#19130D"/>
+      <stop offset="55%" stop-color="#15100B"/>
+      <stop offset="100%" stop-color="#110C08"/>
+    </linearGradient>
+    <linearGradient id="armb_area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.01"/>
+    </linearGradient>
+    <linearGradient id="pareto_area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.01"/>
+    </linearGradient>
+    <linearGradient id="savings_fill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg_grad)"/>
+  <rect x="14" y="14" width="1172" height="647" fill="none" stroke="#D97706" stroke-width="1.6"/>
+  <rect x="21" y="21" width="1158" height="633" fill="none" stroke="#683909" stroke-width="0.9"/>
+  <rect x="12" y="12" width="4" height="4" fill="#F59E0B"/>
+  <rect x="1184" y="12" width="4" height="4" fill="#F59E0B"/>
+  <rect x="12" y="659" width="4" height="4" fill="#F59E0B"/>
+  <rect x="1184" y="659" width="4" height="4" fill="#F59E0B"/>
+  <text x="44" y="48" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#E05A3A">REMERGENT SKY · CRAFT MODEL DISTILLERY™</text>
+  <text x="398" y="48" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#F59E0B">·  BATCH 01  ·  75-TASK FRONTIER PARETO</text>
+  <text x="44" y="84" font-family="Lato, DejaVu Sans, sans-serif" font-size="26.5" font-weight="900" fill="#F5E6C8">sol + ergotamine matches gpt-6.2-astra at <tspan fill="#A78BFA">3.6× lower API cost</tspan></text>
+  <text x="44" y="109" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.8" font-weight="400" fill="#9B8C73">75 held-out Python/Rust/Swift repos · Network-disabled Docker verifiers · 0 timeouts · 0 infra errors</text>
+  <rect x="842" y="34" width="314" height="84" fill="#0E0A07" stroke="#D97706" stroke-width="1.2"/>
+  <rect x="846" y="38" width="306" height="76" fill="none" stroke="#683909" stroke-width="0.8" stroke-dasharray="3 3"/>
+  <text x="894.3" y="77" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#34D399">3.6×</text>
+  <text x="894.3" y="97" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="600" fill="#D6C6A8">vs astra (-72%)</text>
+  <line x1="946.7" y1="48" x2="946.7" y2="104" stroke="#3D2614" stroke-width="1"/>
+  <text x="999.0" y="77" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#A78BFA">4.5×</text>
+  <text x="999.0" y="97" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="600" fill="#D6C6A8">Swift savings</text>
+  <line x1="1051.3" y1="48" x2="1051.3" y2="104" stroke="#3D2614" stroke-width="1"/>
+  <text x="1103.7" y="77" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#F59E0B">$0.00</text>
+  <text x="1103.7" y="97" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="600" fill="#D6C6A8">62.7% local</text>
+  <line x1="44" y1="129" x2="1156" y2="129" stroke="#683909" stroke-width="1" stroke-dasharray="4 4"/>
+  <rect x="44" y="144" width="678" height="456" fill="#0E0A07" stroke="#3D2614" stroke-width="1.1"/>
+  <text x="62" y="170" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#F5E6C8">COST–ACCURACY PARETO FRONTIER (75 HELD-OUT REPOS)</text>
+  <text x="704" y="170" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.8" fill="#9B8C73">Upper-left = strictly better</text>
+  <line x1="108" y1="544.0" x2="692" y2="544.0" stroke="#2A1F16" stroke-width="0.9"/>
+  <text x="98" y="548.0" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" fill="#9B8C73">40%</text>
+  <line x1="108" y1="496.9" x2="692" y2="496.9" stroke="#2A1F16" stroke-width="0.9"/>
+  <text x="98" y="500.9" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" fill="#9B8C73">50%</text>
+  <line x1="108" y1="449.8" x2="692" y2="449.8" stroke="#2A1F16" stroke-width="0.9"/>
+  <text x="98" y="453.8" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" fill="#9B8C73">60%</text>
+  <line x1="108" y1="402.6" x2="692" y2="402.6" stroke="#2A1F16" stroke-width="0.9"/>
+  <text x="98" y="406.6" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" fill="#9B8C73">70%</text>
+  <line x1="108" y1="355.5" x2="692" y2="355.5" stroke="#2A1F16" stroke-width="0.9"/>
+  <text x="98" y="359.5" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" fill="#9B8C73">80%</text>
+  <line x1="108" y1="308.4" x2="692" y2="308.4" stroke="#2A1F16" stroke-width="0.9"/>
+  <text x="98" y="312.4" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" fill="#9B8C73">90%</text>
+  <line x1="108" y1="261.3" x2="692" y2="261.3" stroke="#683909" stroke-width="0.9" stroke-dasharray="4 4"/>
+  <text x="98" y="265.3" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" fill="#D6C6A8">100%</text>
+  <line x1="108.0" y1="200" x2="108.0" y2="544" stroke="#231912" stroke-width="0.8"/>
+  <text x="108.0" y="562" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" fill="#9B8C73">$0</text>
+  <line x1="181.0" y1="200" x2="181.0" y2="544" stroke="#231912" stroke-width="0.8"/>
+  <text x="181.0" y="562" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" fill="#9B8C73">$2</text>
+  <line x1="254.0" y1="200" x2="254.0" y2="544" stroke="#231912" stroke-width="0.8"/>
+  <text x="254.0" y="562" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" fill="#9B8C73">$4</text>
+  <line x1="327.0" y1="200" x2="327.0" y2="544" stroke="#231912" stroke-width="0.8"/>
+  <text x="327.0" y="562" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" fill="#9B8C73">$6</text>
+  <line x1="400.0" y1="200" x2="400.0" y2="544" stroke="#231912" stroke-width="0.8"/>
+  <text x="400.0" y="562" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" fill="#9B8C73">$8</text>
+  <line x1="473.0" y1="200" x2="473.0" y2="544" stroke="#231912" stroke-width="0.8"/>
+  <text x="473.0" y="562" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" fill="#9B8C73">$10</text>
+  <line x1="546.0" y1="200" x2="546.0" y2="544" stroke="#231912" stroke-width="0.8"/>
+  <text x="546.0" y="562" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" fill="#9B8C73">$12</text>
+  <line x1="619.0" y1="200" x2="619.0" y2="544" stroke="#231912" stroke-width="0.8"/>
+  <text x="619.0" y="562" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" fill="#9B8C73">$14</text>
+  <line x1="692.0" y1="200" x2="692.0" y2="544" stroke="#231912" stroke-width="0.8"/>
+  <text x="692.0" y="562" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.5" fill="#9B8C73">$16</text>
+  <line x1="108" y1="200" x2="108" y2="544" stroke="#683909" stroke-width="1.1"/>
+  <line x1="108" y1="544" x2="692" y2="544" stroke="#683909" stroke-width="1.1"/>
+  <text x="400.0" y="581" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10" fill="#9B8C73">Total Frontier API Spend Across 75 Tasks (USD · Lower is Better)</text>
+  <polygon points="108.0,544.0 108.0,437.0 256.8,261.3 643.1,261.3 643.1,544.0" fill="url(#pareto_area)"/>
+  <polyline points="108.0,500.2 108.0,437.0 256.8,261.3" fill="none" stroke="#A78BFA" stroke-width="2.6" stroke-dasharray="6 3"/>
+  <line x1="256.8" y1="250.3" x2="256.8" y2="219.6" stroke="#34D399" stroke-width="1.1" stroke-dasharray="2 2"/>
+  <line x1="643.1" y1="251.3" x2="643.1" y2="219.6" stroke="#34D399" stroke-width="1.1" stroke-dasharray="2 2"/>
+  <line x1="264.8" y1="223.6" x2="635.1" y2="223.6" stroke="#34D399" stroke-width="2.0"/>
+  <polygon points="257.8,223.6 266.8,219.6 266.8,227.6" fill="#34D399"/>
+  <polygon points="642.1,223.6 633.1,219.6 633.1,227.6" fill="#34D399"/>
+  <rect x="325.9" y="210.6" width="248" height="24" rx="4" fill="#101B16" stroke="#34D399" stroke-width="1"/>
+  <text x="449.9" y="226.1" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.0" font-weight="700" fill="#34D399">Same 75/75 · 3.6× cheaper (-72.2%)</text>
+  <circle cx="108.0" cy="500.2" r="6" fill="#0E0A07" stroke="#A78BFA" stroke-width="2.4"/>
+  <text x="122.0" y="498.2" font-family="Lato, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#D6C6A8">ergotamine v5.7b <tspan font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.8" fill="#9B8C73">(ACI-20)</tspan></text>
+  <text x="122.0" y="512.2" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.6" fill="#A78BFA">49.3% (37/75) · $0.00 · 56% Rust</text>
+  <circle cx="108.0" cy="437.0" r="9.5" fill="#A78BFA" fill-opacity="0.22"/>
+  <circle cx="108.0" cy="437.0" r="6.5" fill="#A78BFA" stroke="#F5E6C8" stroke-width="1.5"/>
+  <text x="123.0" y="435.0" font-family="Lato, DejaVu Sans, sans-serif" font-size="12" font-weight="800" fill="#F5E6C8">ergotamine v5.7b <tspan font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.8" fill="#A78BFA">(ACI+k=3)</tspan></text>
+  <text x="123.0" y="450.0" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.6" fill="#34D399">62.7% (47/75) · $0.00 · 80% Swift</text>
+  <circle cx="256.8" cy="261.3" r="14" fill="#A78BFA" fill-opacity="0.24"/>
+  <circle cx="256.8" cy="261.3" r="8.2" fill="#A78BFA" stroke="#F59E0B" stroke-width="2.2"/>
+  <rect x="118" y="282.5" width="156" height="56" rx="4" fill="#17110C" stroke="#A78BFA" stroke-width="1.2"/>
+  <line x1="256.8" y1="282.5" x2="256.8" y2="272.3" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="128" y="299.5" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="8.6" font-weight="700" fill="#34D399">★ PARETO OPTIMAL</text>
+  <text x="128" y="315.5" font-family="Lato, DejaVu Sans, sans-serif" font-size="12.2" font-weight="900" fill="#F5E6C8">sol + ergotamine</text>
+  <text x="128" y="330.5" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.8" font-weight="700" fill="#A78BFA">100% (75/75) · $4.08</text>
+  <line x1="293.3" y1="281.0" x2="304.4" y2="362.7" stroke="#F59E0B" stroke-width="1.1" stroke-dasharray="2 2"/>
+  <circle cx="293.3" cy="274.0" r="6.5" fill="#F59E0B" stroke="#0E0A07" stroke-width="1.5"/>
+  <text x="312.4" y="376.7" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="11.5" font-weight="800" fill="#F59E0B">gpt-6.2-sol alone</text>
+  <text x="312.4" y="390.7" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.5" fill="#D6C6A8">97.3% (73/75) · $5.08</text>
+  <text x="312.4" y="402.7" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.0" fill="#9B8C73">63.0s med (Arm A)</text>
+  <line x1="367.8" y1="272.4" x2="403.8" y2="304.5" stroke="#E05A3A" stroke-width="1.1" stroke-dasharray="2 2"/>
+  <circle cx="362.8" cy="267.4" r="6.5" fill="#E05A3A" stroke="#0E0A07" stroke-width="1.5"/>
+  <text x="443.8" y="315.5" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="11.5" font-weight="800" fill="#E05A3A">sol + sol subagent</text>
+  <text x="443.8" y="329.5" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.5" fill="#D6C6A8">98.7% (74/75) · $6.98</text>
+  <text x="443.8" y="341.5" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.0" fill="#9B8C73">91.0s med (Control C)</text>
+  <rect x="636.1" y="254.3" width="14" height="14" rx="2" fill="#F5E6C8" stroke="#F59E0B" stroke-width="1.8"/>
+  <line x1="643.1" y1="270.3" x2="639.1" y2="353.3" stroke="#D6C6A8" stroke-width="1.1" stroke-dasharray="2 2"/>
+  <text x="651.1" y="367.3" text-anchor="end" font-family="Lato, DejaVu Sans, sans-serif" font-size="12" font-weight="800" fill="#F5E6C8">gpt-6.2-astra alone</text>
+  <text x="651.1" y="381.3" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.8" fill="#F59E0B">100% (75/75) · $14.66</text>
+  <text x="651.1" y="394.3" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.0" fill="#9B8C73">60.7s med · fastest wall</text>
+  <rect x="740" y="144" width="416" height="276" fill="#0E0A07" stroke="#3D2614" stroke-width="1.1"/>
+  <text x="756" y="169" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#F5E6C8">75-TASK HEAD-TO-HEAD SCORECARD</text>
+  <line x1="754" y1="201" x2="1142" y2="201" stroke="#683909" stroke-width="0.9"/>
+  <text x="756" y="194" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.2" font-weight="700" fill="#9B8C73">CONFIGURATION</text>
+  <text x="930" y="194" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.2" font-weight="700" fill="#9B8C73">ALL</text>
+  <text x="984" y="194" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.2" font-weight="700" fill="#9B8C73">SWIFT</text>
+  <text x="1032" y="194" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.2" font-weight="700" fill="#9B8C73">HARD</text>
+  <text x="1092" y="194" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.2" font-weight="700" fill="#9B8C73">USD</text>
+  <text x="1140" y="194" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.2" font-weight="700" fill="#9B8C73">WALL</text>
+  <text x="756" y="223" font-family="Lato, DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#D6C6A8">ergotamine (ACI-20)</text>
+  <text x="930" y="223" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="400" fill="#D6C6A8">49.3%</text>
+  <text x="984" y="223" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="400" fill="#D6C6A8">45%</text>
+  <text x="1032" y="223" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="400" fill="#D6C6A8">13%</text>
+  <text x="1092" y="223" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.4" font-weight="700" fill="#34D399">$0.00</text>
+  <text x="1140" y="223" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10" fill="#9B8C73">136s</text>
+  <rect x="750" y="239" width="396" height="28" rx="2" fill="#15100B"/>
+  <text x="756" y="256" font-family="Lato, DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#A78BFA">ergotamine (ACI+k=3)</text>
+  <text x="930" y="256" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="400" fill="#D6C6A8">62.7%</text>
+  <text x="984" y="256" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="400" fill="#D6C6A8">80%</text>
+  <text x="1032" y="256" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="400" fill="#D6C6A8">50%</text>
+  <text x="1092" y="256" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.4" font-weight="700" fill="#34D399">$0.00</text>
+  <text x="1140" y="256" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10" fill="#9B8C73">97s</text>
+  <rect x="750" y="272" width="396" height="28" rx="3" fill="#231932" stroke="#A78BFA" stroke-width="1"/>
+  <text x="756" y="289" font-family="Lato, DejaVu Sans, sans-serif" font-size="11.2" font-weight="900" fill="#F5E6C8">sol + ergotamine ★</text>
+  <text x="930" y="289" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#34D399">100%</text>
+  <text x="984" y="289" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#D6C6A8">100%</text>
+  <text x="1032" y="289" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="700" fill="#D6C6A8">100%</text>
+  <text x="1092" y="289" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.4" font-weight="700" fill="#34D399">$4.08</text>
+  <text x="1140" y="289" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10" fill="#9B8C73">124s</text>
+  <rect x="750" y="305" width="396" height="28" rx="2" fill="#15100B"/>
+  <text x="756" y="322" font-family="Lato, DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#F59E0B">gpt-6.2-sol alone</text>
+  <text x="930" y="322" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="400" fill="#D6C6A8">97.3%</text>
+  <text x="984" y="322" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="400" fill="#D6C6A8">90%</text>
+  <text x="1032" y="322" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="400" fill="#D6C6A8">88%</text>
+  <text x="1092" y="322" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.4" font-weight="700" fill="#D6C6A8">$5.08</text>
+  <text x="1140" y="322" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10" fill="#9B8C73">63s</text>
+  <text x="756" y="355" font-family="Lato, DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#E05A3A">sol + sol subagent</text>
+  <text x="930" y="355" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="400" fill="#D6C6A8">98.7%</text>
+  <text x="984" y="355" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="400" fill="#D6C6A8">100%</text>
+  <text x="1032" y="355" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="400" fill="#D6C6A8">94%</text>
+  <text x="1092" y="355" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.4" font-weight="700" fill="#E05A3A">$6.98</text>
+  <text x="1140" y="355" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10" fill="#9B8C73">91s</text>
+  <rect x="750" y="371" width="396" height="28" rx="2" fill="#15100B"/>
+  <text x="756" y="388" font-family="Lato, DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#F5E6C8">gpt-6.2-astra alone</text>
+  <text x="930" y="388" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="400" fill="#34D399">100%</text>
+  <text x="984" y="388" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="400" fill="#D6C6A8">100%</text>
+  <text x="1032" y="388" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.2" font-weight="400" fill="#D6C6A8">100%</text>
+  <text x="1092" y="388" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10.4" font-weight="700" fill="#E05A3A">$14.66</text>
+  <text x="1140" y="388" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="10" fill="#9B8C73">61s</text>
+  <rect x="740" y="434" width="416" height="166" fill="#0E0A07" stroke="#3D2614" stroke-width="1.1"/>
+  <text x="756" y="458" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="11" font-weight="700" letter-spacing="0.8" fill="#F59E0B">WHY HYBRID BEATS BOTH ALONE</text>
+  <circle cx="762" cy="482" r="3.2" fill="#A78BFA"/>
+  <text x="773" y="486" font-family="Lato, DejaVu Sans, sans-serif" font-size="11.4" font-weight="700" fill="#F5E6C8">Complementary Swift specialist</text>
+  <text x="773" y="501" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.4" fill="#9B8C73">$0 ergotamine (80% Sw) solved both Hard Swift</text>
+  <text x="773" y="513" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.4" fill="#9B8C73">repos that gpt-6.2-sol missed (-78% vs astra).</text>
+  <circle cx="762" cy="535" r="3.2" fill="#34D399"/>
+  <text x="773" y="539" font-family="Lato, DejaVu Sans, sans-serif" font-size="11.4" font-weight="700" fill="#F5E6C8">4.5× Swift · 3.6× overall vs gpt-6.2-astra</text>
+  <text x="773" y="554" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.4" fill="#9B8C73">Same 75/75 verified pass rate ($4.08 vs $14.66).</text>
+  <circle cx="762" cy="575" r="3.2" fill="#F59E0B"/>
+  <text x="773" y="579" font-family="Lato, DejaVu Sans, sans-serif" font-size="11.4" font-weight="700" fill="#F5E6C8">Clear operating trade-off</text>
+  <text x="773" y="593" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.4" fill="#9B8C73">astra wins speed (61s); sol+ergo wins $/pass.</text>
+  <rect x="44" y="616" width="1112" height="30" fill="#0E0A07" stroke="#683909" stroke-width="0.9"/>
+  <text x="58" y="635" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.8" fill="#D6C6A8"><tspan font-weight="700" fill="#A78BFA">MODEL:</tspan> Ergotamine-Coder-26B-A3B Q8_0 (25.91 GiB) on M5 Pro 64 GB via Splash · Apache 2.0</text>
+  <text x="1142" y="635" text-anchor="end" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="9.8" fill="#9B8C73">huggingface.co/RemergentSky/Ergotamine-Coder-26B-A3B-GGUF</text>
+</svg>
