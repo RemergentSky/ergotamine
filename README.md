@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.remergentsky.com">
-    <img alt="ergotamine v5.7b (C33H35N5O5) — +73% coding uplift over stock Inkling-2-Mini" src="assets/ergotamine-hf-hero.png" width="100%" />
+    <img alt="Ergotamine-Coder-26B-A3B — +73% coding uplift over stock Inkling-2-Mini" src="assets/ergotamine-hf-hero.png" width="100%" />
   </a>
 </p>
 
@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://www.remergentsky.com"><strong>remergentsky.com</strong></a> &middot;
-  <a href="https://huggingface.co/RemergentSky/ergotamine-v5.7b"><strong>Hugging Face Weights</strong></a> &middot;
+  <a href="https://huggingface.co/RemergentSky/Ergotamine-Coder-26B-A3B-GGUF"><strong>Hugging Face Weights</strong></a> &middot;
   <a href="docs/MODEL_CARD.md"><strong>Model Card</strong></a> &middot;
   <a href="docs/RESEARCH_LAB_NOTEBOOK.md"><strong>Lab Notebook</strong></a> &middot;
   <a href="docs/MACBOOK_SPLASH_SETUP.md"><strong>MacBook Splash Setup</strong></a> &middot;
@@ -25,7 +25,7 @@
 
 ---
 
-**`ergotamine` (`v5.7b`, `C₃₃H₃₅N₅O₅`)** is a Mac-local agentic coding model and reproducible distillation pipeline built for **Apple Silicon unified memory** via **Splash** (`Q8_0` / `Q6_K` / `Q4_K_M` GGUF).
+**`Ergotamine-Coder-26B-A3B`** *(checkpoint `v5.7b`)* is a Mac-local agentic coding model and reproducible distillation pipeline built for **Apple Silicon unified memory** via **Splash** (`Q8_0` / `Q6_K` / `Q4_K_M` GGUF).
 
 It distills execution-verified multi-turn software engineering from **`Amazon-FMR/Ergo`** (1.1T total / 55B active MoE) + local on-policy ReST^EM and surgical on-policy DPO into **`thinkingmachines/Inkling-2-Mini`** (26.4B total / 3.4B active looped MoE, Apache 2.0), specializing in **Python, Rust, and Swift** with **zero hard safety violations (`0/72`)** and **~146 tok/s** decode on an M5 Pro 64 GB MacBook Pro — built end-to-end for **`$171.55`** total cloud compute.
 
@@ -64,13 +64,13 @@ Tested with the exact same `--aci --commit-fork-turn 8 --commit-fork-k 3` harnes
 
 ## Model Variants & Apple Silicon Footprint
 
-Published on Hugging Face at [**`RemergentSky/ergotamine-v5.7b`**](https://huggingface.co/RemergentSky/ergotamine-v5.7b):
+Published on Hugging Face at [**`RemergentSky/Ergotamine-Coder-26B-A3B-GGUF`**](https://huggingface.co/RemergentSky/Ergotamine-Coder-26B-A3B-GGUF):
 
 | Artifact | Precision | Size | Recommended Mac | Notes |
 | :--- | :---: | :---: | :--- | :--- |
-| **`ergotamine_v5_7b_dpo_ep0_5.Q8_0.gguf`** *(flagship)* | `Q8_0` GGUF | `25.91 GiB` | 48–64 GB+ | Near-lossless daily driver (`~146 tok/s` D3 / `~101–104 tok/s` SWE) |
-| **`ergotamine_v5_7b_dpo_ep0_5.Q6_K.gguf`** | `Q6_K` GGUF | `21.88 GiB` | 36–48 GB+ | Lighter footprint with minimal quality delta |
-| **`ergotamine_v5_7b_dpo_ep0_5.Q4_K_M.gguf`** | `Q4_K_M` GGUF | `16.28 GiB` | 24–36 GB+ | Compact deployment for 24–32 GB Macs |
+| **`Ergotamine-Coder-26B-A3B.Q8_0.gguf`** *(flagship)* | `Q8_0` GGUF | `25.91 GiB` | 48–64 GB+ | Near-lossless daily driver (`~146 tok/s` D3 / `~101–104 tok/s` SWE) |
+| **`Ergotamine-Coder-26B-A3B.Q6_K.gguf`** | `Q6_K` GGUF | `21.88 GiB` | 36–48 GB+ | Lighter footprint with minimal quality delta |
+| **`Ergotamine-Coder-26B-A3B.Q4_K_M.gguf`** | `Q4_K_M` GGUF | `16.28 GiB` | 24–36 GB+ | Compact deployment for 24–32 GB Macs |
 | **`lora/`** (`adapter_model.safetensors`) | BF16 PEFT (`r=32`) | `3.02 GiB` | Merge / research | Reproducible pure-CPU merge onto `thinkingmachines/Inkling-2-Mini` |
 
 ---
@@ -80,16 +80,16 @@ Published on Hugging Face at [**`RemergentSky/ergotamine-v5.7b`**](https://huggi
 ### 1. Download & run directly with Splash
 
 ```bash
-HF_XET_HIGH_PERFORMANCE=1 hf download RemergentSky/ergotamine-v5.7b \
-  ergotamine_v5_7b_dpo_ep0_5.Q8_0.gguf chat_template.jinja \
-  --local-dir ~/Models/ergotamine-v5.7b
+HF_XET_HIGH_PERFORMANCE=1 hf download RemergentSky/Ergotamine-Coder-26B-A3B-GGUF \
+  Ergotamine-Coder-26B-A3B.Q8_0.gguf chat_template.jinja \
+  --local-dir ~/Models/Ergotamine-Coder-26B-A3B-GGUF
 
 splash serve \
-  --model local/ergotamine-v5.7b \
-  --model-dir ~/Models/ergotamine-v5.7b/ergotamine_v5_7b_dpo_ep0_5.Q8_0.gguf \
-  --chat-template-file ~/Models/ergotamine-v5.7b/chat_template.jinja \
+  --model local/Ergotamine-Coder-26B-A3B \
+  --model-dir ~/Models/Ergotamine-Coder-26B-A3B-GGUF/Ergotamine-Coder-26B-A3B.Q8_0.gguf \
+  --chat-template-file ~/Models/Ergotamine-Coder-26B-A3B-GGUF/chat_template.jinja \
   --language-only \
-  --served-model-name ergotamine-v5.7b \
+  --served-model-name Ergotamine-Coder-26B-A3B \
   --port 8001
 ```
 
@@ -101,7 +101,7 @@ See [`docs/MACBOOK_SPLASH_SETUP.md`](docs/MACBOOK_SPLASH_SETUP.md) or run the tu
 ./scripts/install_macbook_ergotamine_service.sh
 ```
 
-Then point T3 Code (or any OpenAI-compatible agent) at `http://127.0.0.1:8001/v1` with model `ergotamine-v5.7b`.
+Then point T3 Code (or any OpenAI-compatible agent) at `http://127.0.0.1:8001/v1` with model `Ergotamine-Coder-26B-A3B`.
 
 ### 3. Re-export any LoRA adapter locally on CPU (`$0` GPU)
 
@@ -130,12 +130,12 @@ Full experimental genealogy (`v5.0`–`v5.8` + `v5.7b`) and all 13 empirical dis
 ```text
 ergo-m5-64/
 ├── PLAN.md                     # Architecture, budget guardrails & phase plan
-├── assets/                     # Verified C33H35N5O5 logos, banners, icons, social cards
+├── assets/                     # Logos, banners, icons, social cards
 ├── configs/                    # Bedrock, public repos & Phase 5.0–5.7b SFT/DPO YAML configs
 ├── docker/                     # Network-isolated Python, Rust, and Swift verifier images
 ├── docs/
 │   ├── RESEARCH_LAB_NOTEBOOK.md # Full v5.0–v5.7b receipts, SHA256s & 13 discoveries
-│   ├── MODEL_CARD.md           # Hugging Face Hub model card (v5.7b)
+│   ├── MODEL_CARD.md           # Hugging Face Hub model card (Ergotamine-Coder-26B-A3B)
 │   ├── MACBOOK_SPLASH_SETUP.md # Permanent macOS LaunchAgent & T3 Code setup
 │   ├── BRAND.md                # Visual identity, chemical structure spec & palette
 │   └── LAUNCH_POSTS.md         # X (Twitter) launch thread & frontier benchmark spec
@@ -149,7 +149,7 @@ ergo-m5-64/
 
 ## The Name & Molecule
 
-**Ergotamine** (`C₃₃H₃₅N₅O₅`, PubChem CID `8223`, molecular weight `581.67 g/mol`) is a naturally occurring ergopeptine alkaloid — a compact, high-potency molecule built from a tetracyclic ergoline core fused via an amide bridge to a cyclol tripeptide. Our logo renders its exact 43-heavy-atom, 50-bond structure with all six natural chiral stereocenters verified against its isomeric SMILES.
+**Ergotamine** is a naturally occurring ergopeptine alkaloid — a compact, high-potency molecule built from a tetracyclic ergoline core fused via an amide bridge to a cyclol tripeptide. Our logo renders its 43-heavy-atom, 50-bond structure with all six natural chiral stereocenters.
 
 ---
 

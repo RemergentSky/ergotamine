@@ -1,6 +1,6 @@
-# Permanent Apple Silicon Splash + T3 Code Setup (`ergotamine v5.7b`)
+# Permanent Apple Silicon Splash + T3 Code Setup (`Ergotamine-Coder-26B-A3B`)
 
-Run `ergotamine v5.7b` (`25.91 GiB Q8_0`, `~146 tok/s` decode, `0` hard safety violations) as a permanent background service on your MacBook Pro and wire it into **T3 Code** or any OpenAI-compatible coding agent.
+Run `Ergotamine-Coder-26B-A3B` (`25.91 GiB Q8_0`, `~146 tok/s` decode, `0` hard safety violations) as a permanent background service on your MacBook Pro and wire it into **T3 Code** or any OpenAI-compatible coding agent.
 
 ## 1. Install the Permanent LaunchAgent (Apple Silicon)
 
@@ -10,12 +10,12 @@ From your local repo checkout on macOS:
 ./scripts/install_macbook_ergotamine_service.sh
 ```
 
-By default, the installer pulls the flagship **`Q8_0`** GGUF (`25.91 GiB`) and Splash `chat_template.jinja` from [`RemergentSky/ergotamine-v5.7b`](https://huggingface.co/RemergentSky/ergotamine-v5.7b) (use `--quant Q6_K` for 36–48 GB Macs or `--quant Q4_K_M` for 24–36 GB Macs):
+By default, the installer pulls the flagship **`Q8_0`** GGUF (`25.91 GiB`) and Splash `chat_template.jinja` from [`RemergentSky/Ergotamine-Coder-26B-A3B-GGUF`](https://huggingface.co/RemergentSky/Ergotamine-Coder-26B-A3B-GGUF) (use `--quant Q6_K` for 36–48 GB Macs or `--quant Q4_K_M` for 24–36 GB Macs):
 
-- Reuses an existing verified GGUF in `~/Models/ergotamine-v5.7b` (or an optional `--source-dir /path/to/local/dir` or `host:/path` via `rsync`).
+- Reuses an existing verified GGUF in `~/Models/Ergotamine-Coder-26B-A3B-GGUF` (or an optional `--source-dir /path/to/local/dir` or `host:/path` via `rsync`).
 - Verifies exact SHA256 (`45779561234388aca2042e587699de00219e86a73c4771e42f54283858e13935` for `Q8_0`, `7a0e033ff8fb...` for `Q6_K`, `e27850a2fe5d...` for `Q4_K_M`).
 - Installs and boots `~/Library/LaunchAgents/com.remergentsky.ergotamine-splash.plist` (`RunAtLoad=true`, `KeepAlive=true`, logs in `~/Library/Logs/ergotamine-splash.log`).
-- Waits until `http://127.0.0.1:8001/v1/models` advertises `ergotamine-v5.7b`.
+- Waits until `http://127.0.0.1:8001/v1/models` advertises `Ergotamine-Coder-26B-A3B`.
 
 To verify or uninstall later:
 ```bash
@@ -27,7 +27,7 @@ curl -s http://127.0.0.1:8001/v1/models
 
 Configure a local OpenAI-compatible provider pointing to:
 - **Base URL:** `http://127.0.0.1:8001/v1`
-- **Model ID:** `ergotamine-v5.7b`
+- **Model ID:** `Ergotamine-Coder-26B-A3B`
 - **API Key:** `local` (any non-empty placeholder)
 - **Recommended context:** `64K–128K` (Splash supports full `1M` declared window with `<1 GB` host RSS overhead on 64 GB unified memory)
 

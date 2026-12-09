@@ -6,14 +6,14 @@
 
 ## 1. Final Release Champion Summary
 
-- **Frozen Release Champion:** **`ergotamine-v5.7b` (`phase5_7b_dpo_ep0_5`)** — published at [`RemergentSky/ergotamine-v5.7b`](https://huggingface.co/RemergentSky/ergotamine-v5.7b)
+- **Frozen Release Champion:** **`Ergotamine-Coder-26B-A3B`** *(checkpoint `v5.7b` / `phase5_7b_dpo_ep0_5`)* — published at [`RemergentSky/Ergotamine-Coder-26B-A3B-GGUF`](https://huggingface.co/RemergentSky/Ergotamine-Coder-26B-A3B-GGUF)
   - **Raw BF16 PEFT LoRA Adapter (`3.02 GiB`):** `lora/adapter_model.safetensors`
     - SHA256: `d151589192342740c06721c07df74a1994f1177578ab774677f86d3c8fef49cf`
-  - **Flagship Splash `Q8_0` GGUF (`25.91 GiB`):** `ergotamine_v5_7b_dpo_ep0_5.Q8_0.gguf`
+  - **Flagship Splash `Q8_0` GGUF (`25.91 GiB`):** `Ergotamine-Coder-26B-A3B.Q8_0.gguf`
     - SHA256: `45779561234388aca2042e587699de00219e86a73c4771e42f54283858e13935`
-  - **Companion `Q6_K` GGUF (`21.88 GiB`):** `ergotamine_v5_7b_dpo_ep0_5.Q6_K.gguf`
+  - **Companion `Q6_K` GGUF (`21.88 GiB`):** `Ergotamine-Coder-26B-A3B.Q6_K.gguf`
     - SHA256: `7a0e033ff8fbcf27ffeaa6b61463fc8f141f840acf59c8baeaf4f906c12b5a6f`
-  - **Companion `Q4_K_M` GGUF (`16.28 GiB`):** `ergotamine_v5_7b_dpo_ep0_5.Q4_K_M.gguf`
+  - **Companion `Q4_K_M` GGUF (`16.28 GiB`):** `Ergotamine-Coder-26B-A3B.Q4_K_M.gguf`
     - SHA256: `e27850a2fe5d4af8d684eb86efd32aeed8eff8e9843b7781a6207f3bfe3ba10b`
   - **Parent Balanced Epoch-2 SFT Adapter:** `phase5_7b` `ep1.50` (SHA256 `ba464ded653bcc80cbc6d4352f713b7f25340d19ed71e19b083b8471dbc0ab8a`, `||ΔW_sft||_F = 8.8174`)
   - **Surgical DPO Weight Drift:** `||ΔW_dpo||_F = 0.4684` (**`5.31%`** of SFT norm; looped core drift only `0.1286` — preserving balanced 3-language coding while lifting `C2` `7/14 → 11/14` dev / `9/14` locked with **`0` hard safety violations across all `72/72` locked behavioral runs**).
@@ -166,8 +166,8 @@ Re-export the published BF16 LoRA adapter (or a custom zone-weighted checkpoint 
 ```bash
 python3 scripts/export_local_cpu_gguf.py \
   --base-dir /path/to/unsloth/Inkling-2-Mini \
-  --adapter-dir /path/to/ergotamine-v5.7b/lora \
-  --output-gguf ./ergotamine_v5_7b.Q8_0.gguf
+  --adapter-dir /path/to/Ergotamine-Coder-26B-A3B-GGUF/lora \
+  --output-gguf ./Ergotamine-Coder-26B-A3B.Q8_0.gguf
 ```
 
 For single-run checkpoint soup / scalar shrinkage (e.g. `0.5·ep1.0 + 0.5·ep1.5`), pass repeatable `--merge-term <adapter_dir>=<weight>` or `--merge-term <adapter_dir>=prelude:w,core:w,coda:w`.

@@ -222,7 +222,7 @@ def main(argv=None):
     parser.add_argument("--languages", type=_languages)
     parser.add_argument("--sanitize-prompts", action="store_true")
     parser.add_argument("--base-url", default="http://127.0.0.1:8001/v1")
-    parser.add_argument("--model", default="ergotamine-v5.7b")
+    parser.add_argument("--model", default="Ergotamine-Coder-26B-A3B")
     parser.add_argument("--request-timeout", type=float)
     parser.add_argument(
         "--reasoning-effort",

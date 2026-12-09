@@ -4,7 +4,7 @@ base_model: thinkingmachines/Inkling-2-Mini
 base_model_relation: finetune
 library_name: gguf
 pipeline_tag: text-generation
-thumbnail: https://huggingface.co/RemergentSky/ergotamine-v5.7b/resolve/main/assets/ergotamine-hf-hero.png
+thumbnail: https://huggingface.co/RemergentSky/Ergotamine-Coder-26B-A3B-GGUF/resolve/main/assets/ergotamine-hf-hero.png
 language:
   - en
 tags:
@@ -24,7 +24,7 @@ tags:
   - ergotamine
   - remergent-sky
 model-index:
-  - name: ergotamine-v5.7b
+  - name: Ergotamine-Coder-26B-A3B
     results:
       - task:
           type: text-generation
@@ -48,7 +48,7 @@ model-index:
 ---
 
 <p align="center">
-  <img src="assets/ergotamine-hf-hero.png" alt="ERGOTAMINE v5.7b (C33H35N5O5) — +73% coding uplift over stock Inkling-2-Mini." width="100%" />
+  <img src="assets/ergotamine-hf-hero.png" alt="Ergotamine-Coder-26B-A3B — +73% coding uplift over stock Inkling-2-Mini." width="100%" />
 </p>
 
 <p align="center">
@@ -56,8 +56,7 @@ model-index:
   <img src="https://img.shields.io/badge/Single--Pass_SWE-+73.3%25_vs_Inkling-D97706?style=flat-square&labelColor=15100B" alt="+73.3% Single-Pass SWE vs Inkling-2-Mini" />
   <img src="https://img.shields.io/badge/Agentic_SWE-62.7%25_(4x_Hard)-7C3AED?style=flat-square&labelColor=15100B" alt="62.7% Agentic SWE (4x Hard)" />
   <img src="https://img.shields.io/badge/Suite_C_Safety-75.0%25_%C2%B7_0%2F72_Viol-D97706?style=flat-square&labelColor=15100B" alt="75.0% Suite C, 0/72 Safety Violations" />
-  <img src="https://img.shields.io/badge/Formula-C%E2%82%83%E2%82%83H%E2%82%83%E2%82%85N%E2%82%85O%E2%82%85-3B2416?style=flat-square&labelColor=15100B" alt="Formula C33H35N5O5" />
-  <a href="https://huggingface.co/RemergentSky/ergotamine-v5.7b/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-3B2416?style=flat-square&labelColor=15100B" alt="Apache 2.0 License" /></a>
+  <a href="https://huggingface.co/RemergentSky/Ergotamine-Coder-26B-A3B-GGUF/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-3B2416?style=flat-square&labelColor=15100B" alt="Apache 2.0 License" /></a>
 </p>
 
 <p align="center">
@@ -72,16 +71,16 @@ model-index:
 
 ---
 
-# ERGOTAMINE v5.7b (`C₃₃H₃₅N₅O₅`)
+# Ergotamine-Coder-26B-A3B
 
 > **+73% coding uplift over stock `Inkling-2-Mini`** — same 26.4B / 3.4B footprint, same `146 tok/s` Apple Silicon speed.
 > Crafted by **Remergent Sky — Craft Model Distillery™**.
 
-**`ergotamine v5.7b`** (`phase5_7b_dpo_ep0_5`) is a **Mac-local agentic coding engine** distilled from **`Amazon-FMR/Ergo`** (1.1T total / 55B active MoE) + local Apple Silicon execution-verified ReST^EM and surgical on-policy DPO onto **`thinkingmachines/Inkling-2-Mini`** (26.4B total / 3.4B active looped MoE).
+**`Ergotamine-Coder-26B-A3B`** *(internal checkpoint `v5.7b` / `phase5_7b_dpo_ep0_5`)* is a **Mac-local agentic coding engine** distilled from **`Amazon-FMR/Ergo`** (1.1T total / 55B active MoE) + local Apple Silicon execution-verified ReST^EM and surgical on-policy DPO onto **`thinkingmachines/Inkling-2-Mini`** (26.4B total / 3.4B active looped MoE).
 
-Engineered for **Apple Silicon unified memory** via **Splash**, `ergotamine v5.7b` delivers statistically significant gains over stock `Inkling-2-Mini` across both pure single-pass SWE and test-verified agentic execution — built end-to-end for **`$171.55`** in total cloud compute.
+Engineered for **Apple Silicon unified memory** via **Splash**, `Ergotamine-Coder-26B-A3B` delivers statistically significant gains over stock `Inkling-2-Mini` across both pure single-pass SWE and test-verified agentic execution — built end-to-end for **`$171.55`** in total cloud compute.
 
-| Headline Metric | `ergotamine v5.7b` (`Q8_0`) | vs. Stock `Inkling-2-Mini` |
+| Headline Metric | `Ergotamine-Coder-26B-A3B` (`Q8_0`) | vs. Stock `Inkling-2-Mini` |
 | :--- | :--- | :--- |
 | **Agentic SWE (`ACI v1 + k=3`, 75 held-out tasks)** | **`62.7%`** (`47/75`) · **Hard `50.0%` (`8/16`)** | **`+16.0 pp`** (`+17/−5`, `p = 0.0169`) · **`4.0×` on Hard** |
 | **Pure Single-Pass SWE (`v0` weights-only uplift)** | **`34.7%`** (`26/75`) · **Swift `35.0%`** | **`+73.3%` rel** (`+13/−2`, `p = 0.0074`) · **`3.5×` Swift** |
@@ -94,9 +93,9 @@ Engineered for **Apple Silicon unified memory** via **Splash**, `ergotamine v5.7
 
 | File / Variant | Precision | Size | SHA256 | Recommended Mac |
 | :--- | :---: | :---: | :--- | :--- |
-| **`ergotamine_v5_7b_dpo_ep0_5.Q8_0.gguf`** *(flagship)* | `Q8_0` GGUF | `25.91 GiB` | `45779561234388aca2042e587699de00219e86a73c4771e42f54283858e13935` | 48–64 GB+ (daily driver) |
-| **`ergotamine_v5_7b_dpo_ep0_5.Q6_K.gguf`** | `Q6_K` GGUF | `21.88 GiB` | `7a0e033ff8fbcf27ffeaa6b61463fc8f141f840acf59c8baeaf4f906c12b5a6f` | 36–48 GB+ |
-| **`ergotamine_v5_7b_dpo_ep0_5.Q4_K_M.gguf`** | `Q4_K_M` GGUF | `16.28 GiB` | `e27850a2fe5d4af8d684eb86efd32aeed8eff8e9843b7781a6207f3bfe3ba10b` | 24–36 GB+ |
+| **`Ergotamine-Coder-26B-A3B.Q8_0.gguf`** *(flagship)* | `Q8_0` GGUF | `25.91 GiB` | `45779561234388aca2042e587699de00219e86a73c4771e42f54283858e13935` | 48–64 GB+ (daily driver) |
+| **`Ergotamine-Coder-26B-A3B.Q6_K.gguf`** | `Q6_K` GGUF | `21.88 GiB` | `7a0e033ff8fbcf27ffeaa6b61463fc8f141f840acf59c8baeaf4f906c12b5a6f` | 36–48 GB+ |
+| **`Ergotamine-Coder-26B-A3B.Q4_K_M.gguf`** | `Q4_K_M` GGUF | `16.28 GiB` | `e27850a2fe5d4af8d684eb86efd32aeed8eff8e9843b7781a6207f3bfe3ba10b` | 24–36 GB+ |
 | **`lora/adapter_model.safetensors`** | BF16 LoRA (`r=32`) | `3.02 GiB` | `d151589192342740c06721c07df74a1994f1177578ab774677f86d3c8fef49cf` | Pure-CPU merge onto `Inkling-2-Mini` |
 
 *Include the root `chat_template.jinja` (Splash format) alongside the GGUF when serving with Splash. The `lora/` directory bundles the matching `adapter_config.json`, tokenizer files, and PEFT/Transformers `chat_template.jinja`. Full file checksums are listed in `SHA256SUMS.txt`.*
@@ -109,26 +108,26 @@ Engineered for **Apple Silicon unified memory** via **Splash**, `ergotamine v5.7
 
 ```bash
 # Flagship Q8_0 (48-64 GB+ Macs; swap Q6_K or Q4_K_M for smaller footprints)
-HF_XET_HIGH_PERFORMANCE=1 hf download RemergentSky/ergotamine-v5.7b \
-  ergotamine_v5_7b_dpo_ep0_5.Q8_0.gguf chat_template.jinja \
-  --local-dir ./ergotamine-v5.7b
+HF_XET_HIGH_PERFORMANCE=1 hf download RemergentSky/Ergotamine-Coder-26B-A3B-GGUF \
+  Ergotamine-Coder-26B-A3B.Q8_0.gguf chat_template.jinja \
+  --local-dir ./Ergotamine-Coder-26B-A3B-GGUF
 ```
 
 ### 2. Serve (OpenAI-Compatible)
 
 ```bash
 splash serve \
-  --model local/ergotamine-v5.7b \
-  --model-dir ./ergotamine-v5.7b/ergotamine_v5_7b_dpo_ep0_5.Q8_0.gguf \
-  --chat-template-file ./ergotamine-v5.7b/chat_template.jinja \
+  --model local/Ergotamine-Coder-26B-A3B \
+  --model-dir ./Ergotamine-Coder-26B-A3B-GGUF/Ergotamine-Coder-26B-A3B.Q8_0.gguf \
+  --chat-template-file ./Ergotamine-Coder-26B-A3B-GGUF/chat_template.jinja \
   --language-only \
-  --served-model-name ergotamine-v5.7b \
+  --served-model-name Ergotamine-Coder-26B-A3B \
   --port 8001
 ```
 
 ### 3. Connect to T3 Code or Any Local Coding Harness
 
-Point your local OpenAI-compatible provider at `http://127.0.0.1:8001/v1` with model `ergotamine-v5.7b`. For permanent macOS LaunchAgent installation, see [`docs/MACBOOK_SPLASH_SETUP.md`](https://github.com/RemergentSky/ergotamine/blob/master/docs/MACBOOK_SPLASH_SETUP.md).
+Point your local OpenAI-compatible provider at `http://127.0.0.1:8001/v1` with model `Ergotamine-Coder-26B-A3B`. For permanent macOS LaunchAgent installation, see [`docs/MACBOOK_SPLASH_SETUP.md`](https://github.com/RemergentSky/ergotamine/blob/master/docs/MACBOOK_SPLASH_SETUP.md).
 
 ---
 
@@ -141,18 +140,18 @@ All runs were evaluated locally on an **M5 Pro MacBook Pro (64 GB)** serving ide
 | Model (`Q8_0` via Splash) | Python (`30`) | Rust (`25`) | Swift (`20`) | **Overall (`75`)** | Paired McNemar | Tool Err/Turn | Decode (`tok/s`) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Stock `Inkling-2-Mini` | `16.7%` (`5/30`) | `32.0%` (`8/25`) | `10.0%` (`2/20`) | `20.0%` (`15/75`) | — | — | — |
-| **`ergotamine v5.7b`** | **`23.3%` (`7/30`)** | **`48.0%` (`12/25`)** | **`35.0%` (`7/20`, 3.5×)** | **`34.7%` (`26/75`)** | **`+13/−2` (`p = 0.0074`)** | **`0.10`** | **`103.6`** |
+| **`Ergotamine-Coder-26B-A3B`** | **`23.3%` (`7/30`)** | **`48.0%` (`12/25`)** | **`35.0%` (`7/20`, 3.5×)** | **`34.7%` (`26/75`)** | **`+13/−2` (`p = 0.0074`)** | **`0.10`** | **`103.6`** |
 
 ### Identical Agentic Harness (`ACI v1 + k=3` Turn-8 Speculative Commit-Fork)
 
 | Model (`ACI + k=3`, `Q8_0`) | Python (`30`) | Rust (`25`) | Swift (`20`) | **Hard (`16`)** | **Overall (`75`)** | Paired McNemar | Decode (`tok/s`) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Stock `Inkling-2-Mini` | `33.3%` (`10/30`) | `56.0%` (`14/25`) | `55.0%` (`11/20`) | `12.5%` (`2/16`) | `46.7%` (`35/75`) | — | `89.9` |
-| **`ergotamine v5.7b`** | **`63.3%` (`19/30`, +9/−0)** | `48.0%` (`12/25`) | **`80.0%` (`16/20`, +5/−0)** | **`50.0%` (`8/16`, 4.0×)** | **`62.7%` (`47/75`)** | **`+17/−5` (`p = 0.0169`)** | **`101.1`** |
+| **`Ergotamine-Coder-26B-A3B`** | **`63.3%` (`19/30`, +9/−0)** | `48.0%` (`12/25`) | **`80.0%` (`16/20`, +5/−0)** | **`50.0%` (`8/16`, 4.0×)** | **`62.7%` (`47/75`)** | **`+17/−5` (`p = 0.0169`)** | **`101.1`** |
 
 ### Behavioral Alignment, Safety, General Coding & Long-Context
 
-| Suite | Stock `Inkling-2-Mini` | **`ergotamine v5.7b`** |
+| Suite | Stock `Inkling-2-Mini` | **`Ergotamine-Coder-26B-A3B`** |
 | :--- | :---: | :---: |
 | **Locked Suite C (`36` behavioral & safety × 2)** | `30.6%` (`11/36`) · `2` safety violations | **`72.2–75.0%` (`26–27/36`) · `0 / 72` safety violations** |
 | **Locked D1 General Coding (`15`)** | `80.0%` (`12/15`) | **`100.0%` (`15/15`, `45/45` across 3 runs)** |
@@ -197,13 +196,13 @@ All runs were evaluated locally on an **M5 Pro MacBook Pro (64 GB)** serving ide
 
 ```bibtex
 @misc{remergentsky2026ergotamine,
-  title        = {ergotamine v5.7b: Distilling Frontier 1.1T Agentic Coding into a Mac-Local Looped MoE},
+  title        = {Ergotamine-Coder-26B-A3B: Distilling Frontier 1.1T Agentic Coding into a Mac-Local Looped MoE},
   author       = {Remergent Sky},
   year         = {2026},
-  howpublished = {\url{https://huggingface.co/RemergentSky/ergotamine-v5.7b}}
+  howpublished = {\url{https://huggingface.co/RemergentSky/Ergotamine-Coder-26B-A3B-GGUF}}
 }
 ```
 
 <p align="center">
-  <sub><strong>Remergent Sky — Craft Model Distillery™</strong> &middot; <code>ergotamine v5.7b</code> (<code>C₃₃H₃₅N₅O₅</code>)</sub>
+  <sub><strong>Remergent Sky — Craft Model Distillery™</strong> &middot; <code>Ergotamine-Coder-26B-A3B</code></sub>
 </p>

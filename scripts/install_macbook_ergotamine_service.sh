@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Install (or uninstall) a permanent macOS LaunchAgent serving ergotamine v5.7b
+# Install (or uninstall) a permanent macOS LaunchAgent serving Ergotamine-Coder-26B-A3B
 # via Splash on Apple Silicon (http://127.0.0.1:8001/v1) for T3 Code and local agents.
 #
 # Usage (run locally on Apple Silicon macOS):
@@ -12,11 +12,11 @@ set -euo pipefail
 label="com.remergentsky.ergotamine-splash"
 plist="$HOME/Library/LaunchAgents/${label}.plist"
 log_file="$HOME/Library/Logs/ergotamine-splash.log"
-model_dir="$HOME/Models/ergotamine-v5.7b"
-hf_repo="RemergentSky/ergotamine-v5.7b"
+model_dir="$HOME/Models/Ergotamine-Coder-26B-A3B-GGUF"
+hf_repo="RemergentSky/Ergotamine-Coder-26B-A3B-GGUF"
 source_dir=""
 quant="Q8_0"
-served_name="ergotamine-v5.7b"
+served_name="Ergotamine-Coder-26B-A3B"
 port="8001"
 uninstall=false
 
@@ -35,15 +35,15 @@ done
 
 case "$quant" in
     Q8_0)
-        gguf_file="ergotamine_v5_7b_dpo_ep0_5.Q8_0.gguf"
+        gguf_file="Ergotamine-Coder-26B-A3B.Q8_0.gguf"
         expected_sha="45779561234388aca2042e587699de00219e86a73c4771e42f54283858e13935"
         ;;
     Q6_K)
-        gguf_file="ergotamine_v5_7b_dpo_ep0_5.Q6_K.gguf"
+        gguf_file="Ergotamine-Coder-26B-A3B.Q6_K.gguf"
         expected_sha="7a0e033ff8fbcf27ffeaa6b61463fc8f141f840acf59c8baeaf4f906c12b5a6f"
         ;;
     Q4_K_M)
-        gguf_file="ergotamine_v5_7b_dpo_ep0_5.Q4_K_M.gguf"
+        gguf_file="Ergotamine-Coder-26B-A3B.Q4_K_M.gguf"
         expected_sha="e27850a2fe5d4af8d684eb86efd32aeed8eff8e9843b7781a6207f3bfe3ba10b"
         ;;
     *)
