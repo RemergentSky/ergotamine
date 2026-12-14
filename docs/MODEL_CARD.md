@@ -4,7 +4,6 @@ base_model: thinkingmachines/Inkling-2-Mini
 base_model_relation: finetune
 library_name: gguf
 pipeline_tag: text-generation
-thumbnail: https://huggingface.co/RemergentSky/Ergotamine-Coder-26B-A3B-GGUF/resolve/main/assets/ergotamine-hf-hero.png
 language:
   - en
 tags:
@@ -65,7 +64,7 @@ model-index:
   <img src="https://img.shields.io/badge/Immutable_SWE-+66.7%25_vs_Inkling-D97706?style=flat-square&labelColor=120B07" alt="+66.7% Immutable SWE Uplift vs Inkling-2-Mini" />
   <img src="https://img.shields.io/badge/Frontier_Offload-3.6x_Lower_Spend-7C3AED?style=flat-square&labelColor=120B07" alt="3.6x Lower Frontier API Spend" />
   <img src="https://img.shields.io/badge/Safety-0%2F72_Violations-D97706?style=flat-square&labelColor=120B07" alt="0/72 Hard Safety Violations" />
-  <a href="https://huggingface.co/RemergentSky/Ergotamine-Coder-26B-A3B-GGUF/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-3B2416?style=flat-square&labelColor=120B07" alt="Apache 2.0 License" /></a>
+  <a href="../LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-3B2416?style=flat-square&labelColor=120B07" alt="Apache 2.0 License" /></a>
 </p>
 
 <p align="center">
@@ -114,16 +113,9 @@ Engineered for **Apple Silicon unified memory** via **Splash**, `Ergotamine-Code
 
 ## Quickstart (Apple Silicon / Splash)
 
-### 1. Download Weights
+Downloads of Ergotamine v5.7b are on hold. [Request a one-time release update](https://www.remergentsky.com/#quickstart).
 
-```bash
-# Flagship Q8_0 (48-64 GB+ Macs; swap Q6_K or Q4_K_M for smaller footprints)
-HF_XET_HIGH_PERFORMANCE=1 hf download RemergentSky/Ergotamine-Coder-26B-A3B-GGUF \
-  Ergotamine-Coder-26B-A3B.Q8_0.gguf chat_template.jinja \
-  --local-dir ./ergotamine
-```
-
-### 2. Serve Locally via Splash (`$0.00/token`)
+### Serve an existing local copy via Splash (`$0.00/token`)
 
 ```bash
 splash serve \

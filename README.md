@@ -15,7 +15,6 @@
 
 <p align="center">
   <a href="https://remergentsky.com"><strong>remergentsky.com</strong></a> &middot;
-  <a href="https://huggingface.co/RemergentSky/Ergotamine-Coder-26B-A3B-GGUF"><strong>Hugging Face Weights</strong></a> &middot;
   <a href="docs/MODEL_CARD.md"><strong>Model Card</strong></a> &middot;
   <a href="docs/MACBOOK_SPLASH_SETUP.md"><strong>MacBook Splash Setup</strong></a> &middot;
   <a href="eval/README.md"><strong>Eval Harness</strong></a> &middot;
@@ -103,7 +102,7 @@ Direct head-to-head on all **75 held-out tasks** (`0` timeouts, `0` infra errors
 
 ## Model Variants & Apple Silicon Footprint
 
-Published on Hugging Face at [**`RemergentSky/Ergotamine-Coder-26B-A3B-GGUF`**](https://huggingface.co/RemergentSky/Ergotamine-Coder-26B-A3B-GGUF):
+Downloads of Ergotamine v5.7b are on hold. [Request a one-time release update](https://www.remergentsky.com/#quickstart).
 
 | Artifact | Precision | Size | Recommended Mac | Notes |
 | :--- | :---: | :---: | :--- | :--- |
@@ -116,13 +115,11 @@ Published on Hugging Face at [**`RemergentSky/Ergotamine-Coder-26B-A3B-GGUF`**](
 
 ## Quickstart (Apple Silicon / Splash + T3 Code)
 
-### 1. Download & run directly with Splash
+### 1. Run an existing local copy with Splash
+
+Use your existing GGUF and chat template in the directory below.
 
 ```bash
-HF_XET_HIGH_PERFORMANCE=1 hf download RemergentSky/Ergotamine-Coder-26B-A3B-GGUF \
-  Ergotamine-Coder-26B-A3B.Q8_0.gguf chat_template.jinja \
-  --local-dir ./ergotamine
-
 splash serve \
   --model local/Ergotamine-Coder-26B-A3B \
   --model-dir ./ergotamine/Ergotamine-Coder-26B-A3B.Q8_0.gguf \

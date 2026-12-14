@@ -5,7 +5,6 @@
 # Usage (run locally on Apple Silicon macOS):
 #   ./scripts/install_macbook_ergotamine_service.sh
 #   ./scripts/install_macbook_ergotamine_service.sh --quant Q6_K --port 8001
-#   ./scripts/install_macbook_ergotamine_service.sh --source-dir /path/or/host:/dir
 #   ./scripts/install_macbook_ergotamine_service.sh --uninstall
 set -euo pipefail
 
@@ -13,8 +12,6 @@ label="com.remergentsky.ergotamine-splash"
 plist="$HOME/Library/LaunchAgents/${label}.plist"
 log_file="$HOME/Library/Logs/ergotamine-splash.log"
 model_dir="$HOME/Models/Ergotamine-Coder-26B-A3B-GGUF"
-hf_repo="RemergentSky/Ergotamine-Coder-26B-A3B-GGUF"
-source_dir=""
 quant="Q8_0"
 served_name="Ergotamine-Coder-26B-A3B"
 port="8001"
@@ -26,8 +23,6 @@ while [ "$#" -gt 0 ]; do
         --port) port="$2"; shift 2 ;;
         --model-name) served_name="$2"; shift 2 ;;
         --model-dir) model_dir="$2"; shift 2 ;;
-        --hf-repo) hf_repo="$2"; shift 2 ;;
-        --source-dir) source_dir="$2"; shift 2 ;;
         --uninstall) uninstall=true; shift ;;
         *) echo "Unknown flag: $1" >&2; exit 2 ;;
     esac
@@ -67,24 +62,12 @@ if [ -z "$splash_bin" ]; then
     exit 1
 fi
 
-mkdir -p "$model_dir" "$HOME/Library/LaunchAgents" "$HOME/Library/Logs"
-
-if [ ! -f "$model_dir/$gguf_file" ] || [ ! -f "$model_dir/chat_template.jinja" ]; then
-    if [ -n "$source_dir" ]; then
-        echo "[ergotamine] Syncing $gguf_file and chat_template.jinja from ${source_dir} ..."
-        rsync -av --progress "${source_dir}/${gguf_file}" "${source_dir}/chat_template.jinja" "$model_dir/"
-    else
-        hf_bin=$(command -v hf || true)
-        if [ -z "$hf_bin" ]; then
-            echo "[ergotamine] ERROR: 'hf' CLI not found. Install huggingface_hub or pass --source-dir." >&2
-            exit 1
-        fi
-        echo "[ergotamine] Downloading $gguf_file and chat_template.jinja from ${hf_repo} ..."
-        HF_XET_HIGH_PERFORMANCE=1 "$hf_bin" download "$hf_repo" \
-            "$gguf_file" chat_template.jinja \
-            --local-dir "$model_dir"
-    fi
+if [ ! -s "$model_dir/$gguf_file" ] || [ ! -s "$model_dir/chat_template.jinja" ]; then
+    echo "[ergotamine] Downloads are on hold. Use --model-dir with your existing $gguf_file and chat_template.jinja." >&2
+    exit 1
 fi
+
+mkdir -p "$HOME/Library/LaunchAgents" "$HOME/Library/Logs"
 
 echo "[ergotamine] Verifying SHA256 of $model_dir/$gguf_file ..."
 actual_sha=$(shasum -a 256 "$model_dir/$gguf_file" | awk '{print $1}')
